@@ -1,0 +1,41 @@
+﻿caches: trajectories_le.json, trajectories_le2.json, trajectories_le3.json, trajectories_le4.json, trajectories_le5.json, trajectories_gtogeo.json
+pool 7357 variants, 643209 columns  [0s]
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+LP has 1200 rows; 643209 cols; 1929627 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [3e+01, 3e+03]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+1200 rows, 643209 cols, 1929627 nonzeros 0s
+1200 rows, 643209 cols, 1929627 nonzeros 0s
+Presolve reductions: rows 1200(-0); columns 643209(-0); nonzeros 1929627(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 1.0s
+      10442    -5.6764085647e+05 Pr: 340(7479) 6.0s
+      20990    -5.2762825039e+05 Pr: 375(11503) 11.0s
+      29476    -5.2258698248e+05 Pr: 338(1796) 16.1s
+      35849    -5.1195066769e+05 Pr: 242(1035) 21.2s
+      37901    -5.1181402581e+05 Pr: 111(185) 26.5s
+      38381    -5.1180776079e+05 Pr: 0(0); Du: 0(5.55041e-08) 29.5s
+      38381    -5.1180776079e+05 Pr: 0(0); Du: 0(5.55041e-08) 29.5s
+Model status        : Optimal
+Simplex   iterations: 38381
+Objective value     : -5.1180776079e+05
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :         29.54
+current triples covered by the column set: 400/400
+LP upper bound: 511,807.8 kg
+dive: 400 fixed (511,807.8 kg), 0 free columns
+Model has either no columns or no rows, so ignoring user constraint matrix data and initialising empty matrix
+LP has 1200 rows; 0 cols; 0 nonzeros
+Model status        : Empty
+HiGHS run time      :          0.00
+residual MILP: -0.0 kg (gap inf) -> total 511,807.8 kg
+validator: feasible=True total m_d = 511,807.8 kg (400 transfers)
+Submission written (511,486.9 -> 511,807.8 kg)

@@ -1,0 +1,77 @@
+﻿pool 9684 variants (400 selected); to do: 361 low-energy, 39 direct; workers=10
+python.exe : 
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+At line:1 char:403
++ ... ERED = "1"; & "C:\Users\<user>\AppData\Local\Python\pythoncore-3 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\<user>...scalar subtract:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+  [1/23] batch of 24: ok 22  [300s]  total ok 22/24  elapsed 306s
+  [2/23] batch of 24: ok 23  [339s]  total ok 45/48  elapsed 345s
+  [3/23] batch of 24: ok 22  [353s]  total ok 67/72  elapsed 358s
+  [4/23] batch of 24: ok 19  [358s]  total ok 86/96  elapsed 364s
+  [5/23] batch of 24: ok 21  [426s]  total ok 107/120  elapsed 432s
+  [6/23] batch of 24: ok 20  [430s]  total ok 127/144  elapsed 435s
+  [7/23] batch of 1: ok 0  [38s]  total ok 127/145  elapsed 473s
+  [8/23] batch of 6: ok 6  [18s]  total ok 133/151  elapsed 491s
+  [9/23] batch of 6: ok 5  [14s]  total ok 138/157  elapsed 506s
+  [10/23] batch of 6: ok 6  [12s]  total ok 144/163  elapsed 517s
+  [11/23] batch of 24: ok 21  [516s]  total ok 165/187  elapsed 521s
+  [12/23] batch of 24: ok 22  [520s]  total ok 187/211  elapsed 525s
+  [13/23] batch of 6: ok 4  [12s]  total ok 191/217  elapsed 529s
+  [14/23] batch of 6: ok 6  [8s]  total ok 197/223  elapsed 533s
+  [15/23] batch of 3: ok 3  [5s]  total ok 200/226  elapsed 534s
+  [16/23] batch of 6: ok 5  [13s]  total ok 205/232  elapsed 534s
+  [17/23] batch of 24: ok 17  [529s]  total ok 222/256  elapsed 535s
+  [18/23] batch of 24: ok 19  [538s]  total ok 241/280  elapsed 543s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+  [19/23] batch of 24: ok 18  [356s]  total ok 259/304  elapsed 701s
+  [20/23] batch of 24: ok 22  [357s]  total ok 281/328  elapsed 716s
+  [21/23] batch of 24: ok 22  [429s]  total ok 303/352  elapsed 735s
+  [22/23] batch of 24: ok 22  [402s]  total ok 325/376  elapsed 765s
+  [23/23] batch of 24: ok 18  [367s]  total ok 343/400  elapsed 799s
+done: 343/400 re-converged, data\processed\official\trajectories_official.json

@@ -1,0 +1,60 @@
+﻿caches: trajectories_le.json, trajectories_le2.json, trajectories_le3.json, trajectories_le4.json, trajectories_le5.json, trajectories_le6.json, trajectories_le7.json, trajectories_le8.json, trajectories_gtogeo.json
+pool 7482 variants, 654217 columns  [1s]
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+LP has 1200 rows; 654217 cols; 1962651 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [3e+01, 3e+03]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+1200 rows, 654217 cols, 1962651 nonzeros 0s
+1200 rows, 654217 cols, 1962651 nonzeros 2s
+Presolve reductions: rows 1200(-0); columns 654217(-0); nonzeros 1962651(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 4.4s
+         99    -3.5356665914e+08 Pr: 1101(1.01742e+06) 10.8s
+       1361    -7.3012810540e+05 Pr: 204(1206); Du: 0(7.3738e-08) 16.0s
+       4687    -5.8781853865e+05 Pr: 340(3943) 21.1s
+       8169    -5.7303042213e+05 Pr: 317(5005) 26.2s
+      11465    -5.6671879642e+05 Pr: 366(10557) 31.3s
+      14040    -5.6347690317e+05 Pr: 350(4836) 36.5s
+      15484    -5.6149892038e+05 Pr: 405(8334) 41.6s
+      17034    -5.6022473159e+05 Pr: 414(15725) 47.1s
+      18402    -5.3014281099e+05 Pr: 420(6262) 52.4s
+      19755    -5.2844828874e+05 Pr: 381(3827) 57.5s
+      22531    -5.2732821450e+05 Pr: 388(4002) 63.0s
+      24434    -5.2681876367e+05 Pr: 338(3861) 68.1s
+      26649    -5.2598517436e+05 Pr: 387(3313) 73.3s
+      27924    -5.2573928855e+05 Pr: 366(4044) 78.6s
+      28917    -5.2279608322e+05 Pr: 309(2530) 83.7s
+      30109    -5.1231867361e+05 Pr: 318(3168) 89.3s
+      30947    -5.1224478804e+05 Pr: 329(6803) 94.8s
+      31824    -5.1218544309e+05 Pr: 290(1117) 100.8s
+      32735    -5.1209407048e+05 Pr: 355(1868) 106.9s
+      33308    -5.1205789271e+05 Pr: 261(1091) 113.4s
+      33750    -5.1204610290e+05 Pr: 271(2090) 120.3s
+      34327    -5.1202296047e+05 Pr: 297(1077); Du: 0(4.25052e-09) 125.8s
+      34689    -5.1200075835e+05 Pr: 391(2382) 134.1s
+      34914    -5.1199521823e+05 Pr: 30(39) 140.4s
+      35095    -5.1199154355e+05 Pr: 0(0); Du: 0(3.3433e-09) 145.1s
+      35095    -5.1199154355e+05 Pr: 0(0); Du: 0(3.3433e-09) 145.1s
+Model status        : Optimal
+Simplex   iterations: 35095
+Objective value     : -5.1199154355e+05
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :        145.17
+current triples covered by the column set: 400/400
+LP upper bound: 511,991.5 kg
+dive: 400 fixed (511,991.5 kg), 0 free columns
+Model has either no columns or no rows, so ignoring user constraint matrix data and initialising empty matrix
+LP has 1200 rows; 0 cols; 0 nonzeros
+Model status        : Empty
+HiGHS run time      :          0.00
+residual MILP: -0.0 kg (gap inf) -> total 511,991.5 kg
+validator: feasible=True total m_d = 511,991.5 kg (400 transfers)
+Submission written (511,884.3 -> 511,991.5 kg)

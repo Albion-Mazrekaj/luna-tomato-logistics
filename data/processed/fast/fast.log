@@ -1,0 +1,49 @@
+Keep-awake: Windows idle sleep disabled while this run is active.
+Earth orbits: 400 | Moon orbits: 400 | LTL pairs: 160000
+Cached trajectories: 0
+Pairs to optimise: 39 new + 0 retries  (workers=9, impulses=3)
+  [   1/39] e=185 (LEO) -> l=313 (HLO): DV  4034.2 m/s  ToF  2.6 d  [310s]
+  [   2/39] e=120 (LEO) -> l= 82 (LLO): infeasible  [370s]
+  [   3/39] e=125 (LEO) -> l= 80 (LLO): DV  4227.2 m/s  ToF  2.6 d  [607s]
+  [   4/39] e=352 (LEO) -> l=130 (LLO): DV  4118.6 m/s  ToF  2.7 d  [717s]
+  [   5/39] e=318 (LEO) -> l= 18 (LLO): DV  4098.7 m/s  ToF  2.6 d  [748s]
+  [   6/39] e=326 (LEO) -> l=  2 (LLO): DV  4117.8 m/s  ToF  2.7 d  [784s]
+  [   7/39] e=317 (LEO) -> l= 36 (LLO): infeasible  [786s]
+  [   8/39] e=350 (LEO) -> l= 13 (LLO): infeasible  [843s]
+  [   9/39] e=334 (LEO) -> l= 45 (LLO): infeasible  [861s]
+  [  10/39] e=123 (LEO) -> l= 14 (LLO): infeasible  [908s]
+  [  11/39] e=328 (LEO) -> l= 54 (LLO): DV  4076.8 m/s  ToF  2.7 d  [905s]
+  [  12/39] e=370 (LEO) -> l= 30 (LLO): DV  4100.4 m/s  ToF  2.7 d  [812s]
+  [  13/39] e= 53 (LEO) -> l= 65 (LLO): DV  4203.6 m/s  ToF  2.6 d  [737s]
+  [  14/39] e= 73 (LEO) -> l=127 (LLO): DV  4102.2 m/s  ToF  2.7 d  [757s]
+  [  15/39] e= 59 (LEO) -> l= 15 (LLO): infeasible  [807s]
+  [  16/39] e=157 (LEO) -> l=  4 (LLO): DV  4089.0 m/s  ToF  2.7 d  [758s]
+  [  17/39] e=139 (LEO) -> l= 38 (LLO): DV  4063.1 m/s  ToF  2.7 d  [809s]
+  [  18/39] e= 74 (LEO) -> l= 29 (LLO): infeasible  [828s]
+  [  19/39] e=145 (LEO) -> l=126 (LLO): infeasible  [858s]
+  [  20/39] e= 69 (LEO) -> l= 66 (LLO): infeasible  [1053s]
+  [  21/39] e=239 (LEO) -> l= 55 (LLO): DV  4158.0 m/s  ToF  2.7 d  [584s]
+  [  22/39] e=241 (LEO) -> l= 83 (LLO): DV  4108.8 m/s  ToF  2.7 d  [706s]
+  [  23/39] e=228 (LEO) -> l=347 (HLO): DV  4206.8 m/s  ToF  2.4 d  [222s]
+  [  24/39] e=242 (LEO) -> l=124 (LLO): infeasible  [701s]
+  [  25/39] e=257 (LEO) -> l= 28 (LLO): DV  4052.5 m/s  ToF  2.7 d  [755s]
+  [  26/39] e= 16 (LEO) -> l=142 (LLO): DV  4220.5 m/s  ToF  2.5 d  [622s]
+  [  27/39] e=396 (LEO) -> l= 97 (LLO): infeasible  [733s]
+  [  28/39] e=310 (LEO) -> l=143 (LLO): infeasible  [934s]
+  [  29/39] e=390 (LEO) -> l= 33 (LLO): infeasible  [981s]
+  [  30/39] e=220 (LEO) -> l=111 (LLO): DV  4233.4 m/s  ToF  2.5 d  [705s]
+  [  31/39] e=234 (LEO) -> l= 77 (LLO): infeasible  [780s]
+  [  32/39] e= 27 (LEO) -> l= 92 (LLO): DV  4141.3 m/s  ToF  2.6 d  [1200s]
+  [  33/39] e=319 (LEO) -> l=103 (LLO): DV  4146.6 m/s  ToF  2.7 d  [569s]
+  [  34/39] e=392 (LEO) -> l=113 (LLO): DV  4169.3 m/s  ToF  2.6 d  [800s]
+  [  35/39] e=381 (LEO) -> l= 85 (LLO): DV  4120.5 m/s  ToF  2.7 d  [929s]
+  [  36/39] e=383 (LEO) -> l=133 (LLO): infeasible  [649s]
+  [  37/39] e= 51 (LEO) -> l=105 (LLO): DV  4090.9 m/s  ToF  2.7 d  [908s]
+  [  38/39] e=369 (LEO) -> l=120 (LLO): infeasible  [1154s]
+  [  39/39] e= 98 (LEO) -> l= 74 (LLO): DV  4130.9 m/s  ToF  2.6 d  [621s]
+Optimisation time: 3921s
+Trajectory pool: 5332 variants over 2505 (e, l) pairs (5309 from extra caches)
+399 transfers, total m_d = 506,764.1 kg, alternating assignment (21 rounds, 5s)
+  selected transfers from extra caches: 389
+Re-validation: feasible=True, total m_d = 506,764.1 kg
+Submission written to data\processed\fast\submission_fast.json

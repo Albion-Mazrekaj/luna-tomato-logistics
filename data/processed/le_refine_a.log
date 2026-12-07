@@ -1,0 +1,201 @@
+﻿Pairs to refine: 165 over 165 Moon orbits (workers=3)
+  [  1/165] l=168 (ELL): 1 pairs, newton 3, built 1/1, best dv 3048  [25s]  elapsed 30s
+python.exe : 
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+At line:1 char:410
++ ... FFERED="1"; & $py main_lowenergy.py refine --pairs "C:\Users\<user> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\<user>...scalar multiply:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+  [  2/165] l=155 (ELL): 1 pairs, newton 4, built 2/2, best dv 3224  [48s]  elapsed 53s
+  [  3/165] l=165 (ELL): 1 pairs, newton 9, built 2/2, best dv 3079  [51s]  elapsed 56s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+  [  4/165] l= 42 (LLO): 1 pairs, newton 6, built 2/2, best dv 3531  [26s]  elapsed 82s
+  [  5/165] l=107 (LLO): 1 pairs, newton 6, built 2/2, best dv 3564  [53s]  elapsed 84s
+  [  6/165] l=123 (LLO): 1 pairs, newton 5, built 2/2, best dv 3629  [41s]  elapsed 93s
+  [  7/165] l= 53 (LLO): 1 pairs, newton 2, built 2/2, best dv 3534  [31s]  elapsed 113s
+  [  8/165] l= 64 (LLO): 1 pairs, newton 1, built 1/1, best dv 3618  [60s]  elapsed 143s
+  [  9/165] l= 74 (LLO): 1 pairs, newton 5, built 2/2, best dv 3640  [60s]  elapsed 154s
+  [ 10/165] l= 43 (LLO): 1 pairs, newton 4, built 2/2, best dv 3502  [42s]  elapsed 155s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+  [ 11/165] l= 72 (LLO): 1 pairs, newton 7, built 2/2, best dv 3467  [47s]  elapsed 190s
+  [ 12/165] l=149 (LLO): 1 pairs, newton 4, built 2/2, best dv 3526  [38s]  elapsed 192s
+  [ 13/165] l= 46 (LLO): 1 pairs, newton 2, built 1/1, best dv 3651  [48s]  elapsed 204s
+  [ 14/165] l= 23 (LLO): 1 pairs, newton 9, built 2/2, best dv 3517  [33s]  elapsed 225s
+  [ 15/165] l=122 (LLO): 1 pairs, newton 1, built 1/1, best dv 3596  [37s]  elapsed 241s
+  [ 16/165] l= 67 (LLO): 1 pairs, newton 4, built 2/2, best dv 3499  [52s]  elapsed 243s
+  [ 17/165] l= 14 (LLO): 1 pairs, newton 7, built 2/2, best dv 3783  [71s]  elapsed 295s
+  [ 18/165] l= 11 (LLO): 1 pairs, newton 8, built 2/2, best dv 3496  [61s]  elapsed 302s
+  [ 19/165] l= 22 (LLO): 1 pairs, newton 2, built 2/2, best dv 3639  [73s]  elapsed 316s
+  [ 20/165] l=146 (LLO): 1 pairs, newton 1, built 1/1, best dv 3816  [42s]  elapsed 337s
+  [ 21/165] l= 21 (LLO): 1 pairs, newton 4, built 2/2, best dv 3478  [48s]  elapsed 350s
+  [ 22/165] l= 58 (LLO): 1 pairs, newton 7, built 2/2, best dv 3535  [44s]  elapsed 360s
+  [ 23/165] l= 73 (LLO): 1 pairs, newton 4, built 2/2, best dv 3726  [38s]  elapsed 375s
+  [ 24/165] l= 55 (LLO): 1 pairs, newton 3, built 2/2, best dv 3825  [28s]  elapsed 403s
+  [ 25/165] l=161 (ELL): 1 pairs, newton 6, built 2/2, best dv 3179  [50s]  elapsed 410s
+  [ 26/165] l= 29 (LLO): 1 pairs, newton 5, built 2/2, best dv 3633  [67s]  elapsed 417s
+  [ 27/165] l= 18 (LLO): 1 pairs, newton 7, built 2/2, best dv 3834  [56s]  elapsed 460s
+  [ 28/165] l= 45 (LLO): 1 pairs, newton 8, built 2/2, best dv 3781  [50s]  elapsed 461s
+  [ 29/165] l= 25 (LLO): 1 pairs, newton 7, built 2/2, best dv 3769  [48s]  elapsed 465s
+  [ 30/165] l=  6 (LLO): 1 pairs, newton 1, built 1/1, best dv 4024  [30s]  elapsed 491s
+  [ 31/165] l= 28 (LLO): 1 pairs, newton 7, built 2/2, best dv 3724  [35s]  elapsed 501s
+  [ 32/165] l=121 (LLO): 1 pairs, newton 2, built 2/2, best dv 3806  [42s]  elapsed 501s
+  [ 33/165] l= 32 (LLO): 1 pairs, newton 5, built 1/2, best dv 3693  [36s]  elapsed 526s
+  [ 34/165] l= 52 (LLO): 1 pairs, newton 1, built 1/1, best dv 3791  [36s]  elapsed 537s
+  [ 35/165] l= 15 (LLO): 1 pairs, newton 6, built 2/2, best dv 3742  [37s]  elapsed 539s
+  [ 36/165] l= 50 (LLO): 1 pairs, newton 4, built 2/2, best dv 3716  [38s]  elapsed 565s
+  [ 37/165] l= 51 (LLO): 1 pairs, newton 3, built 1/1, best dv 3667  [41s]  elapsed 580s
+  [ 38/165] l=113 (LLO): 1 pairs, newton 3, built 2/2, best dv 3899  [54s]  elapsed 590s
+  [ 39/165] l=134 (LLO): 1 pairs, newton 1, built 1/1, best dv 3829  [46s]  elapsed 611s
+  [ 40/165] l=143 (LLO): 1 pairs, newton 6, built 2/2, best dv 3636  [47s]  elapsed 627s
+  [ 41/165] l= 69 (LLO): 1 pairs, newton 6, built 2/2, best dv 3675  [37s]  elapsed 628s
+  [ 42/165] l=160 (ELL): 1 pairs, newton 5, built 2/2, best dv 3130  [32s]  elapsed 643s
+  [ 43/165] l=173 (ELL): 1 pairs, newton 6, built 2/2, best dv 3092  [31s]  elapsed 658s
+  [ 44/165] l=172 (ELL): 1 pairs, newton 1, built 1/1, best dv 3258  [39s]  elapsed 667s
+  [ 45/165] l= 88 (LLO): 1 pairs, newton 3, built 1/1, best dv 3606  [33s]  elapsed 690s
+  [ 46/165] l= 19 (LLO): 1 pairs, newton 5, built 2/2, best dv 3653  [52s]  elapsed 694s
+  [ 47/165] l= 90 (LLO): 1 pairs, newton 5, built 2/2, best dv 3578  [35s]  elapsed 702s
+  [ 48/165] l=126 (LLO): 1 pairs, newton 8, built 2/2, best dv 3597  [27s]  elapsed 729s
+  [ 49/165] l= 93 (LLO): 1 pairs, newton 4, built 2/2, best dv 3588  [49s]  elapsed 743s
+  [ 50/165] l= 89 (LLO): 1 pairs, newton 5, built 2/2, best dv 3595  [56s]  elapsed 747s
+  [ 51/165] l=137 (LLO): 1 pairs, newton 7, built 2/2, best dv 3635  [42s]  elapsed 771s
+  [ 52/165] l= 10 (LLO): 1 pairs, newton 5, built 2/2, best dv 3597  [67s]  elapsed 811s
+  [ 53/165] l=145 (LLO): 1 pairs, newton 4, built 2/2, best dv 3741  [41s]  elapsed 812s
+  [ 54/165] l=114 (LLO): 1 pairs, newton 3, built 2/2, best dv 3747  [72s]  elapsed 818s
+  [ 55/165] l= 37 (LLO): 1 pairs, newton 6, built 2/2, best dv 3679  [27s]  elapsed 846s
+  [ 56/165] l=117 (LLO): 1 pairs, newton 3, built 2/2, best dv 3672  [40s]  elapsed 850s
+  [ 57/165] l= 68 (LLO): 1 pairs, newton 3, built 2/2, best dv 3763  [61s]  elapsed 874s
+  [ 58/165] l=  9 (LLO): 1 pairs, newton 8, built 2/2, best dv 3576  [40s]  elapsed 886s
+  [ 59/165] l=138 (LLO): 1 pairs, newton 5, built 2/2, best dv 3582  [53s]  elapsed 903s
+  [ 60/165] l= 91 (LLO): 1 pairs, newton 5, built 2/2, best dv 3584  [43s]  elapsed 917s
+  [ 61/165] l= 80 (LLO): 1 pairs, newton 6, built 2/2, best dv 3568  [37s]  elapsed 923s
+  [ 62/165] l=131 (LLO): 1 pairs, newton 8, built 2/2, best dv 3768  [56s]  elapsed 959s
+  [ 63/165] l= 20 (LLO): 1 pairs, newton 9, built 2/2, best dv 3527  [40s]  elapsed 962s
+  [ 64/165] l=129 (LLO): 1 pairs, newton 3, built 2/2, best dv 3627  [50s]  elapsed 966s
+  [ 65/165] l= 57 (LLO): 1 pairs, newton 3, built 2/2, best dv 3528  [30s]  elapsed 992s
+  [ 66/165] l=108 (LLO): 1 pairs, newton 5, built 2/2, best dv 3622  [44s]  elapsed 1002s
+  [ 67/165] l= 76 (LLO): 1 pairs, newton 6, built 2/2, best dv 3816  [44s]  elapsed 1010s
+  [ 68/165] l=125 (LLO): 1 pairs, newton 5, built 2/2, best dv 3794  [32s]  elapsed 1024s
+  [ 69/165] l=127 (LLO): 1 pairs, newton 4, built 2/2, best dv 3779  [38s]  elapsed 1041s
+  [ 70/165] l=167 (ELL): 1 pairs, newton 9, built 2/2, best dv 3136  [34s]  elapsed 1058s
+  [ 71/165] l=150 (ELL): 1 pairs, newton 2, built 1/1, best dv 3155  [58s]  elapsed 1068s
+  [ 72/165] l=128 (LLO): 1 pairs, newton 5, built 2/2, best dv 3549  [34s]  elapsed 1075s
+  [ 73/165] l=144 (LLO): 1 pairs, newton 4, built 2/2, best dv 3572  [27s]  elapsed 1102s
+  [ 74/165] l= 71 (LLO): 1 pairs, newton 8, built 2/2, best dv 3487  [56s]  elapsed 1114s
+  [ 75/165] l= 84 (LLO): 1 pairs, newton 10, built 2/2, best dv 3468  [56s]  elapsed 1124s
+  [ 76/165] l=109 (LLO): 1 pairs, newton 4, built 2/2, best dv 3712  [46s]  elapsed 1148s
+  [ 77/165] l= 98 (LLO): 1 pairs, newton 4, built 2/2, best dv 3594  [37s]  elapsed 1161s
+  [ 78/165] l=142 (LLO): 1 pairs, newton 8, built 2/2, best dv 3531  [52s]  elapsed 1166s
+  [ 79/165] l= 26 (LLO): 1 pairs, newton 3, built 1/1, best dv 3857  [35s]  elapsed 1183s
+  [ 80/165] l= 30 (LLO): 1 pairs, newton 11, built 2/2, best dv 3496  [36s]  elapsed 1202s
+  [ 81/165] l= 60 (LLO): 1 pairs, newton 7, built 2/2, best dv 3583  [43s]  elapsed 1205s
+  [ 82/165] l=  3 (LLO): 1 pairs, newton 5, built 2/2, best dv 3487  [41s]  elapsed 1224s
+  [ 83/165] l=101 (LLO): 1 pairs, newton 7, built 2/2, best dv 3520  [47s]  elapsed 1249s
+  [ 84/165] l=159 (ELL): 1 pairs, newton 7, built 2/2, best dv 3099  [35s]  elapsed 1260s
+  [ 85/165] l= 95 (LLO): 1 pairs, newton 2, built 2/2, best dv 3663  [75s]  elapsed 1280s
+  [ 86/165] l=  5 (LLO): 1 pairs, newton 3, built 2/2, best dv 3882  [43s]  elapsed 1303s
+  [ 87/165] l=171 (ELL): 1 pairs, newton 5, built 2/2, best dv 3193  [56s]  elapsed 1305s
+  [ 88/165] l=119 (LLO): 1 pairs, newton 6, built 2/2, best dv 3576  [54s]  elapsed 1334s
+  [ 89/165] l=148 (LLO): 1 pairs, newton 5, built 2/2, best dv 3830  [41s]  elapsed 1346s
+  [ 90/165] l=  2 (LLO): 1 pairs, newton 4, built 2/2, best dv 3680  [59s]  elapsed 1362s
+  [ 91/165] l=  0 (LLO): 1 pairs, newton 0, built 0/0, best dv nan  [30s]  elapsed 1364s
+  [ 92/165] l= 63 (LLO): 1 pairs, newton 5, built 2/2, best dv 3522  [50s]  elapsed 1397s
+  [ 93/165] l=116 (LLO): 1 pairs, newton 7, built 2/2, best dv 3553  [36s]  elapsed 1400s
+  [ 94/165] l= 70 (LLO): 1 pairs, newton 7, built 2/2, best dv 3586  [43s]  elapsed 1405s
+  [ 95/165] l= 65 (LLO): 1 pairs, newton 7, built 2/2, best dv 3575  [29s]  elapsed 1429s
+  [ 96/165] l= 41 (LLO): 1 pairs, newton 4, built 1/1, best dv 3685  [35s]  elapsed 1431s
+  [ 97/165] l= 61 (LLO): 1 pairs, newton 4, built 2/2, best dv 3568  [35s]  elapsed 1440s
+  [ 98/165] l=  4 (LLO): 1 pairs, newton 6, built 2/2, best dv 3601  [34s]  elapsed 1466s
+  [ 99/165] l=102 (LLO): 1 pairs, newton 5, built 2/2, best dv 3692  [31s]  elapsed 1471s
+  [100/165] l=130 (LLO): 1 pairs, newton 8, built 2/2, best dv 3630  [55s]  elapsed 1484s
+  [101/165] l= 48 (LLO): 1 pairs, newton 10, built 2/2, best dv 3518  [32s]  elapsed 1498s
+  [102/165] l= 35 (LLO): 1 pairs, newton 5, built 2/2, best dv 3654  [40s]  elapsed 1511s
+  [103/165] l= 82 (LLO): 1 pairs, newton 7, built 2/2, best dv 3679  [29s]  elapsed 1513s
+  [104/165] l=110 (LLO): 1 pairs, newton 5, built 2/2, best dv 3741  [26s]  elapsed 1524s
+  [105/165] l=112 (LLO): 1 pairs, newton 7, built 2/2, best dv 3682  [32s]  elapsed 1544s
+  [106/165] l= 16 (LLO): 1 pairs, newton 3, built 2/2, best dv 3720  [38s]  elapsed 1549s
+  [107/165] l= 40 (LLO): 1 pairs, newton 6, built 2/2, best dv 3645  [36s]  elapsed 1560s
+  [108/165] l= 81 (LLO): 1 pairs, newton 4, built 1/1, best dv 3792  [24s]  elapsed 1573s
+  [109/165] l= 66 (LLO): 1 pairs, newton 5, built 2/2, best dv 3817  [32s]  elapsed 1576s
+  [110/165] l= 24 (LLO): 1 pairs, newton 7, built 2/2, best dv 3722  [45s]  elapsed 1605s
+  [111/165] l= 56 (LLO): 1 pairs, newton 11, built 2/2, best dv 3612  [37s]  elapsed 1613s
+  [112/165] l= 86 (LLO): 1 pairs, newton 4, built 2/2, best dv 3814  [58s]  elapsed 1631s
+  [113/165] l=104 (LLO): 1 pairs, newton 5, built 2/2, best dv 3670  [41s]  elapsed 1646s
+  [114/165] l=162 (ELL): 1 pairs, newton 8, built 2/2, best dv 3201  [47s]  elapsed 1661s
+  [115/165] l=151 (ELL): 1 pairs, newton 1, built 1/1, best dv 3245  [32s]  elapsed 1663s
+  [116/165] l= 38 (LLO): 1 pairs, newton 5, built 2/2, best dv 3648  [45s]  elapsed 1692s
+  [117/165] l=124 (LLO): 1 pairs, newton 3, built 2/2, best dv 3684  [46s]  elapsed 1707s
+  [118/165] l= 54 (LLO): 1 pairs, newton 2, built 1/1, best dv 3745  [58s]  elapsed 1721s
+  [119/165] l= 75 (LLO): 1 pairs, newton 5, built 2/2, best dv 3675  [47s]  elapsed 1739s
+  [120/165] l= 33 (LLO): 1 pairs, newton 5, built 2/2, best dv 3761  [40s]  elapsed 1747s
+  [121/165] l=  8 (LLO): 1 pairs, newton 3, built 1/1, best dv 3680  [35s]  elapsed 1756s
+  [122/165] l=106 (LLO): 1 pairs, newton 4, built 2/2, best dv 3699  [56s]  elapsed 1795s
+  [123/165] l= 94 (LLO): 1 pairs, newton 8, built 2/2, best dv 3719  [45s]  elapsed 1802s
+  [124/165] l=140 (LLO): 1 pairs, newton 7, built 2/2, best dv 3622  [58s]  elapsed 1805s
+  [125/165] l=169 (ELL): 1 pairs, newton 4, built 2/2, best dv 3312  [42s]  elapsed 1844s
+  [126/165] l=132 (LLO): 1 pairs, newton 10, built 2/2, best dv 3756  [63s]  elapsed 1859s
+  [127/165] l= 17 (LLO): 1 pairs, newton 8, built 2/2, best dv 3748  [58s]  elapsed 1863s
+  [128/165] l= 27 (LLO): 1 pairs, newton 8, built 2/2, best dv 3619  [45s]  elapsed 1889s
+  [129/165] l= 85 (LLO): 1 pairs, newton 3, built 1/1, best dv 3848  [46s]  elapsed 1904s
+  [130/165] l= 39 (LLO): 1 pairs, newton 4, built 2/2, best dv 3492  [51s]  elapsed 1914s
+  [131/165] l=120 (LLO): 1 pairs, newton 1, built 1/1, best dv 3770  [33s]  elapsed 1947s
+  [132/165] l=115 (LLO): 1 pairs, newton 6, built 2/2, best dv 3773  [44s]  elapsed 1948s
+  [133/165] l=118 (LLO): 1 pairs, newton 3, built 2/2, best dv 3816  [70s]  elapsed 1959s
+  [134/165] l= 59 (LLO): 1 pairs, newton 1, built 1/1, best dv 3665  [36s]  elapsed 1985s
+  [135/165] l= 47 (LLO): 1 pairs, newton 5, built 2/2, best dv 3629  [41s]  elapsed 1988s
+  [136/165] l= 31 (LLO): 1 pairs, newton 6, built 2/2, best dv 3504  [29s]  elapsed 2014s
+  [137/165] l= 87 (LLO): 1 pairs, newton 4, built 2/2, best dv 3579  [58s]  elapsed 2017s
+  [138/165] l=  1 (LLO): 1 pairs, newton 3, built 1/1, best dv 3782  [33s]  elapsed 2021s
+  [139/165] l=  7 (LLO): 1 pairs, newton 0, built 0/0, best dv nan  [25s]  elapsed 2042s
+  [140/165] l=136 (LLO): 1 pairs, newton 1, built 1/1, best dv 3594  [47s]  elapsed 2068s
+  [141/165] l=135 (LLO): 1 pairs, newton 9, built 2/2, best dv 3532  [58s]  elapsed 2072s
+  [142/165] l=100 (LLO): 1 pairs, newton 8, built 2/2, best dv 3530  [47s]  elapsed 2089s
+  [143/165] l=111 (LLO): 1 pairs, newton 5, built 2/2, best dv 3846  [51s]  elapsed 2118s
+  [144/165] l= 96 (LLO): 1 pairs, newton 3, built 1/1, best dv 3639  [47s]  elapsed 2119s
+  [145/165] l=147 (LLO): 1 pairs, newton 3, built 2/2, best dv 3712  [61s]  elapsed 2150s
+  [146/165] l= 34 (LLO): 1 pairs, newton 5, built 2/2, best dv 3665  [32s]  elapsed 2152s
+  [147/165] l=139 (LLO): 1 pairs, newton 4, built 2/2, best dv 3562  [58s]  elapsed 2176s
+  [148/165] l= 49 (LLO): 1 pairs, newton 3, built 2/2, best dv 3622  [28s]  elapsed 2178s
+  [149/165] l=156 (ELL): 1 pairs, newton 5, built 2/2, best dv 3439  [42s]  elapsed 2220s
+  [150/165] l= 13 (LLO): 1 pairs, newton 6, built 2/2, best dv 3850  [69s]  elapsed 2220s
+  [151/165] l= 62 (LLO): 1 pairs, newton 5, built 2/2, best dv 3733  [64s]  elapsed 2240s
+  [152/165] l= 83 (LLO): 1 pairs, newton 4, built 2/2, best dv 3526  [32s]  elapsed 2252s
+  [153/165] l= 44 (LLO): 1 pairs, newton 6, built 2/2, best dv 3597  [51s]  elapsed 2271s
+  [154/165] l=141 (LLO): 1 pairs, newton 9, built 2/2, best dv 3790  [37s]  elapsed 2277s
+  [155/165] l= 12 (LLO): 1 pairs, newton 10, built 2/2, best dv 3836  [55s]  elapsed 2307s
+  [156/165] l= 99 (LLO): 1 pairs, newton 7, built 2/2, best dv 3832  [57s]  elapsed 2334s
+  [157/165] l= 36 (LLO): 1 pairs, newton 4, built 2/2, best dv 3874  [67s]  elapsed 2337s
+  [158/165] l= 79 (LLO): 1 pairs, newton 5, built 2/2, best dv 3736  [50s]  elapsed 2358s
+  [159/165] l=103 (LLO): 1 pairs, newton 4, built 2/2, best dv 3795  [42s]  elapsed 2376s
+  [160/165] l= 97 (LLO): 1 pairs, newton 5, built 2/2, best dv 3844  [38s]  elapsed 2376s
+  [161/165] l=105 (LLO): 1 pairs, newton 5, built 1/2, best dv 3891  [40s]  elapsed 2398s
+  [162/165] l= 77 (LLO): 1 pairs, newton 8, built 2/2, best dv 3822  [24s]  elapsed 2399s
+  [163/165] l= 92 (LLO): 1 pairs, newton 4, built 2/2, best dv 3773  [39s]  elapsed 2414s
+  [164/165] l=133 (LLO): 1 pairs, newton 4, built 2/2, best dv 3937  [37s]  elapsed 2435s
+  [165/165] l=163 (ELL): 1 pairs, newton 3, built 1/1, best dv 3136  [52s]  elapsed 2452s
+Done: 299 new variants; 169 pairs in data\processed\trajectories_le.json

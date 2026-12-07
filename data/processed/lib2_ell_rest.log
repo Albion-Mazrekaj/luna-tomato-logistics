@@ -1,0 +1,24 @@
+extra libraries to build: 23 (n=60000, dvx -50.0..60.0, ToF<=120.0 d)
+  [1/23] l=170: 103 passes [123s] elapsed 125s
+  [2/23] l=153: 107 passes [124s] elapsed 125s
+  [3/23] l=164: 117 passes [124s] elapsed 126s
+  [4/23] l=174: 121 passes [125s] elapsed 126s
+  [5/23] l=158: 105 passes [128s] elapsed 129s
+  [6/23] l=185: 105 passes [123s] elapsed 248s
+  [7/23] l=189: 112 passes [124s] elapsed 250s
+  [8/23] l=205: 113 passes [125s] elapsed 251s
+  [9/23] l=212: 110 passes [125s] elapsed 254s
+  [10/23] l=186: 98 passes [128s] elapsed 254s
+  [11/23] l=227: 131 passes [126s] elapsed 376s
+  [12/23] l=225: 105 passes [129s] elapsed 377s
+  [13/23] l=229: 130 passes [127s] elapsed 378s
+  [14/23] l=234: 121 passes [128s] elapsed 381s
+  [15/23] l=232: 96 passes [129s] elapsed 382s
+  [16/23] l=236: 121 passes [125s] elapsed 501s
+  [17/23] l=242: 110 passes [124s] elapsed 501s
+  [18/23] l=243: 102 passes [125s] elapsed 503s
+  [19/23] l=275: 116 passes [121s] elapsed 504s
+  [20/23] l=264: 112 passes [123s] elapsed 504s
+  [21/23] l=282: 96 passes [78s] elapsed 579s
+  [22/23] l=286: 126 passes [78s] elapsed 579s
+  [23/23] l=290: 117 passes [76s] elapsed 579s

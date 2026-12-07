@@ -1,0 +1,2 @@
+﻿official check: all 400 transfers pass, 516,478.9 kg
+wrote submission_trajectory-matching.json (170,034 bytes): problem=trajectory-matching, challenge=spoc-4-luna-tomato-logistics, len=8400, feasible=True, local score 516,478.9 kg, identical to source: True

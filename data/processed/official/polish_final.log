@@ -1,0 +1,4 @@
+﻿a/e/i deviation at rtol 2.5e-14 (best estimate of what ESA sees): before max 5.45e-07 (median 5.05e-08), after max 4.18e-07 (median 1.77e-15); re-centred 385
+  worst over rtol (1e-13, 2.5e-14) after: max 4.18e-07; transfers with 2.5e-14 deviation > 3e-7: 2
+official check after polish: pass=True worst Moon [2.50027265e-09 4.16805627e-07 1.11118762e-07], total 516,478.9 kg
+written C:\Users\<user>\Downloads\luna-tomato-logistics_1\luna-tomato-logistics\data\processed\official\submission_official.json

@@ -1,0 +1,9 @@
+numpy>=1.24
+scipy>=1.11
+pulp>=2.8
+highspy>=1.7        # MIP/LP solver (GRASP sub-MIPs, LP matcher); PuLP 4.x no longer bundles CBC
+pytest>=7.4
+
+# Optional: only the original SADE optimiser (src/solvers/trajectory_opt.py, main_advanced.py
+# without --match-only) needs pygmo. On Windows: conda install -c conda-forge pygmo
+# pygmo>=2.19

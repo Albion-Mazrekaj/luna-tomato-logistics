@@ -1,0 +1,128 @@
+﻿Pairs to refine: 100 over 100 Moon orbits (workers=11)
+ToF buckets: ((40.0, 48.0), (48.0, 55.0), (55.0, 62.0))
+  [  1/100] l=317 (HLO): 1 pairs, newton 16, built 3/3, best dv 3637  [53s]  elapsed 56s
+  [  2/100] l=350 (HLO): 1 pairs, newton 20, built 3/3, best dv 3632  [54s]  elapsed 57s
+  [  3/100] l=327 (HLO): 1 pairs, newton 3, built 1/1, best dv 3702  [54s]  elapsed 57s
+  [  4/100] l=348 (HLO): 1 pairs, newton 11, built 2/2, best dv 3747  [59s]  elapsed 61s
+  [  5/100] l=395 (HLO): 1 pairs, newton 13, built 2/2, best dv 3687  [62s]  elapsed 64s
+  [  6/100] l=349 (HLO): 1 pairs, newton 19, built 3/3, best dv 3633  [72s]  elapsed 74s
+  [  7/100] l=366 (HLO): 1 pairs, newton 5, built 2/2, best dv 3558  [75s]  elapsed 77s
+  [  8/100] l=319 (HLO): 1 pairs, newton 12, built 3/3, best dv 3542  [75s]  elapsed 78s
+  [  9/100] l=376 (HLO): 1 pairs, newton 7, built 3/3, best dv 3694  [85s]  elapsed 87s
+  [ 10/100] l=353 (HLO): 1 pairs, newton 2, built 2/2, best dv 3555  [90s]  elapsed 92s
+  [ 11/100] l=304 (HLO): 1 pairs, newton 23, built 3/3, best dv 3449  [90s]  elapsed 93s
+  [ 12/100] l=336 (HLO): 1 pairs, newton 17, built 3/3, best dv 3404  [58s]  elapsed 114s
+  [ 13/100] l=321 (HLO): 1 pairs, newton 7, built 2/2, best dv 3793  [61s]  elapsed 125s
+  [ 14/100] l=363 (HLO): 1 pairs, newton 15, built 2/2, best dv 3567  [53s]  elapsed 130s
+  [ 15/100] l=313 (HLO): 1 pairs, newton 1, built 1/1, best dv 3733  [78s]  elapsed 134s
+  [ 16/100] l=307 (HLO): 1 pairs, newton 2, built 1/1, best dv 3602  [77s]  elapsed 134s
+  [ 17/100] l=351 (HLO): 1 pairs, newton 4, built 1/1, best dv 3563  [77s]  elapsed 138s
+  [ 18/100] l=378 (HLO): 1 pairs, newton 17, built 3/3, best dv 3566  [74s]  elapsed 151s
+  [ 19/100] l=347 (HLO): 1 pairs, newton 11, built 2/2, best dv 3814  [66s]  elapsed 153s
+  [ 20/100] l=343 (HLO): 1 pairs, newton 2, built 1/1, best dv 3709  [69s]  elapsed 162s
+  [ 21/100] l=373 (HLO): 1 pairs, newton 8, built 3/3, best dv 3762  [92s]  elapsed 167s
+  [ 22/100] l=303 (HLO): 1 pairs, newton 25, built 3/3, best dv 3400  [85s]  elapsed 177s
+  [ 23/100] l=379 (HLO): 1 pairs, newton 21, built 3/3, best dv 3567  [67s]  elapsed 192s
+  [ 24/100] l=322 (HLO): 1 pairs, newton 23, built 2/3, best dv 3781  [80s]  elapsed 195s
+  [ 25/100] l=377 (HLO): 1 pairs, newton 21, built 3/3, best dv 3600  [66s]  elapsed 200s
+  [ 26/100] l=311 (HLO): 1 pairs, newton 7, built 3/3, best dv 3651  [84s]  elapsed 215s
+  [ 27/100] l=384 (HLO): 1 pairs, newton 22, built 3/3, best dv 3501  [52s]  elapsed 230s
+  [ 28/100] l=309 (HLO): 1 pairs, newton 20, built 3/3, best dv 3573  [99s]  elapsed 233s
+  [ 29/100] l=325 (HLO): 1 pairs, newton 18, built 3/3, best dv 3532  [96s]  elapsed 235s
+  [ 30/100] l=318 (HLO): 1 pairs, newton 13, built 3/3, best dv 3554  [71s]  elapsed 237s
+  [ 31/100] l=338 (HLO): 1 pairs, newton 21, built 3/3, best dv 3534  [48s]  elapsed 240s
+  [ 32/100] l=308 (HLO): 1 pairs, newton 11, built 3/3, best dv 3700  [98s]  elapsed 249s
+  [ 33/100] l=329 (HLO): 1 pairs, newton 13, built 3/3, best dv 3610  [97s]  elapsed 250s
+  [ 34/100] l=358 (HLO): 1 pairs, newton 20, built 3/3, best dv 3520  [94s]  elapsed 256s
+  [ 35/100] l=370 (HLO): 1 pairs, newton 19, built 3/3, best dv 3708  [57s]  elapsed 287s
+  [ 36/100] l=386 (HLO): 1 pairs, newton 15, built 3/3, best dv 3628  [98s]  elapsed 292s
+  [ 37/100] l=310 (HLO): 1 pairs, newton 12, built 3/3, best dv 3588  [106s]  elapsed 306s
+  [ 38/100] l=341 (HLO): 1 pairs, newton 12, built 3/3, best dv 3529  [94s]  elapsed 309s
+python.exe : 
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+At line:1 char:408
++ ... FFERED="1"; & $py main_lowenergy.py refine --pairs data\processed\pai ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\<user>...scalar subtract:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+  [ 39/100] l=312 (HLO): 1 pairs, newton 17, built 3/3, best dv 3488  [80s]  elapsed 320s
+  [ 40/100] l=382 (HLO): 1 pairs, newton 24, built 3/3, best dv 3622  [72s]  elapsed 321s
+  [ 41/100] l=364 (HLO): 1 pairs, newton 20, built 3/3, best dv 3504  [91s]  elapsed 326s
+  [ 42/100] l=392 (HLO): 1 pairs, newton 4, built 3/3, best dv 3656  [76s]  elapsed 326s
+  [ 43/100] l=362 (HLO): 1 pairs, newton 11, built 3/3, best dv 3705  [103s]  elapsed 340s
+  [ 44/100] l=345 (HLO): 1 pairs, newton 6, built 3/3, best dv 3538  [113s]  elapsed 346s
+  [ 45/100] l=306 (HLO): 1 pairs, newton 24, built 3/3, best dv 3619  [65s]  elapsed 352s
+  [ 46/100] l=389 (HLO): 1 pairs, newton 25, built 3/3, best dv 3658  [80s]  elapsed 372s
+  [ 47/100] l=360 (HLO): 1 pairs, newton 17, built 3/3, best dv 3477  [63s]  elapsed 372s
+  [ 48/100] l=302 (HLO): 1 pairs, newton 8, built 3/3, best dv 3729  [120s]  elapsed 377s
+  [ 49/100] l=342 (HLO): 1 pairs, newton 19, built 3/3, best dv 3647  [76s]  elapsed 382s
+  [ 50/100] l=369 (HLO): 1 pairs, newton 10, built 3/3, best dv 3636  [88s]  elapsed 408s
+  [ 51/100] l=375 (HLO): 1 pairs, newton 4, built 3/3, best dv 3646  [87s]  elapsed 413s
+  [ 52/100] l=330 (HLO): 1 pairs, newton 12, built 3/3, best dv 3577  [74s]  elapsed 414s
+  [ 53/100] l=316 (HLO): 1 pairs, newton 19, built 3/3, best dv 3599  [89s]  elapsed 415s
+  [ 54/100] l=396 (HLO): 1 pairs, newton 6, built 3/3, best dv 3666  [97s]  elapsed 418s
+  [ 55/100] l=314 (HLO): 1 pairs, newton 20, built 3/3, best dv 3541  [82s]  elapsed 427s
+  [ 56/100] l=301 (HLO): 1 pairs, newton 16, built 3/3, best dv 3456  [63s]  elapsed 435s
+  [ 57/100] l=397 (HLO): 1 pairs, newton 11, built 3/3, best dv 3702  [84s]  elapsed 436s
+  [ 58/100] l=359 (HLO): 1 pairs, newton 14, built 2/3, best dv 3522  [68s]  elapsed 450s
+  [ 59/100] l=380 (HLO): 1 pairs, newton 12, built 3/3, best dv 3661  [83s]  elapsed 455s
+  [ 60/100] l=398 (HLO): 1 pairs, newton 1, built 1/1, best dv 3677  [90s]  elapsed 467s
+  [ 61/100] l=374 (HLO): 1 pairs, newton 22, built 3/3, best dv 3548  [56s]  elapsed 470s
+  [ 62/100] l=323 (HLO): 1 pairs, newton 0, built 0/0, best dv nan  [18s]  elapsed 473s
+  [ 63/100] l=354 (HLO): 1 pairs, newton 27, built 3/3, best dv 3577  [70s]  elapsed 478s
+  [ 64/100] l=372 (HLO): 1 pairs, newton 20, built 3/3, best dv 3532  [69s]  elapsed 482s
+  [ 65/100] l=387 (HLO): 1 pairs, newton 12, built 3/3, best dv 3473  [76s]  elapsed 489s
+  [ 66/100] l=305 (HLO): 1 pairs, newton 20, built 3/3, best dv 3623  [63s]  elapsed 498s
+  [ 67/100] l=335 (HLO): 1 pairs, newton 19, built 3/3, best dv 3476  [57s]  elapsed 530s
+  [ 68/100] l=344 (HLO): 1 pairs, newton 13, built 3/3, best dv 3660  [103s]  elapsed 530s
+  [ 69/100] l=300 (HLO): 1 pairs, newton 15, built 3/3, best dv 3637  [65s]  elapsed 531s
+  [ 70/100] l=326 (HLO): 1 pairs, newton 8, built 3/3, best dv 3636  [114s]  elapsed 532s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+  [ 71/100] l=394 (HLO): 1 pairs, newton 16, built 3/3, best dv 3609  [87s]  elapsed 538s
+  [ 72/100] l=356 (HLO): 1 pairs, newton 3, built 2/2, best dv 3637  [110s]  elapsed 545s
+  [ 73/100] l=332 (HLO): 1 pairs, newton 15, built 3/3, best dv 3704  [69s]  elapsed 547s
+  [ 74/100] l=383 (HLO): 1 pairs, newton 18, built 3/3, best dv 3662  [66s]  elapsed 565s
+  [ 75/100] l=315 (HLO): 1 pairs, newton 18, built 3/3, best dv 3458  [85s]  elapsed 567s
+  [ 76/100] l=331 (HLO): 1 pairs, newton 16, built 3/3, best dv 3378  [82s]  elapsed 571s
+  [ 77/100] l=367 (HLO): 1 pairs, newton 10, built 3/3, best dv 3608  [111s]  elapsed 582s
+  [ 78/100] l=352 (HLO): 1 pairs, newton 20, built 3/3, best dv 3497  [56s]  elapsed 588s
+  [ 79/100] l=371 (HLO): 1 pairs, newton 13, built 3/3, best dv 3501  [59s]  elapsed 590s
+  [ 80/100] l=339 (HLO): 1 pairs, newton 19, built 3/3, best dv 3369  [60s]  elapsed 590s
+  [ 81/100] l=361 (HLO): 1 pairs, newton 21, built 3/3, best dv 3448  [61s]  elapsed 599s
+  [ 82/100] l=399 (HLO): 1 pairs, newton 2, built 1/1, best dv 3497  [58s]  elapsed 605s
+  [ 83/100] l=368 (HLO): 1 pairs, newton 13, built 3/3, best dv 3551  [105s]  elapsed 636s
+  [ 84/100] l=333 (HLO): 1 pairs, newton 14, built 3/3, best dv 3708  [96s]  elapsed 641s
+  [ 85/100] l=365 (HLO): 1 pairs, newton 22, built 3/3, best dv 3373  [64s]  elapsed 646s
+  [ 86/100] l=334 (HLO): 1 pairs, newton 20, built 3/3, best dv 3553  [60s]  elapsed 658s
+  [ 87/100] l=337 (HLO): 1 pairs, newton 16, built 3/3, best dv 3506  [68s]  elapsed 659s
+  [ 88/100] l=324 (HLO): 1 pairs, newton 18, built 3/3, best dv 3588  [88s]  elapsed 660s
+  [ 89/100] l=328 (HLO): 1 pairs, newton 22, built 3/3, best dv 3555  [97s]  elapsed 662s
+  [ 90/100] l=357 (HLO): 1 pairs, newton 18, built 3/3, best dv 3427  [96s]  elapsed 663s
+  [ 91/100] l=388 (HLO): 1 pairs, newton 20, built 3/3, best dv 3622  [68s]  elapsed 673s
+  [ 92/100] l=320 (HLO): 1 pairs, newton 17, built 3/3, best dv 3514  [91s]  elapsed 682s
+  [ 93/100] l=346 (HLO): 1 pairs, newton 23, built 3/3, best dv 3593  [97s]  elapsed 685s
+  [ 94/100] l=390 (HLO): 1 pairs, newton 5, built 3/3, best dv 3518  [60s]  elapsed 706s
+  [ 95/100] l=355 (HLO): 1 pairs, newton 17, built 3/3, best dv 3472  [74s]  elapsed 709s
+  [ 96/100] l=381 (HLO): 1 pairs, newton 16, built 3/3, best dv 3543  [72s]  elapsed 713s
+  [ 97/100] l=393 (HLO): 1 pairs, newton 8, built 2/2, best dv 3517  [55s]  elapsed 714s
+  [ 98/100] l=340 (HLO): 1 pairs, newton 8, built 3/3, best dv 3543  [62s]  elapsed 721s
+  [ 99/100] l=391 (HLO): 1 pairs, newton 14, built 3/3, best dv 3580  [64s]  elapsed 726s
+  [100/100] l=385 (HLO): 1 pairs, newton 13, built 3/3, best dv 3615  [68s]  elapsed 728s
+Done: 272 new variants; 99 pairs in data\processed\trajectories_le11.json

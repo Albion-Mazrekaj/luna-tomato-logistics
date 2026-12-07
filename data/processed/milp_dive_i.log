@@ -1,0 +1,44 @@
+﻿caches: trajectories_le.json, trajectories_le10.json, trajectories_le2.json, trajectories_le3.json, trajectories_le4.json, trajectories_le5.json, trajectories_le6.json, trajectories_le7.json, trajectories_le8.json, trajectories_le9.json, trajectories_gtogeo.json
+pool 8174 variants, 715458 columns  [0s]
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+LP has 1200 rows; 715458 cols; 2146374 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [3e+01, 3e+03]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+1200 rows, 715458 cols, 2146374 nonzeros 0s
+1200 rows, 715458 cols, 2146374 nonzeros 0s
+Presolve reductions: rows 1200(-0); columns 715458(-0); nonzeros 2146374(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 1.7s
+       3590    -6.0857471077e+05 Pr: 299(2550) 6.7s
+      11695    -5.6671663735e+05 Pr: 384(6715) 11.8s
+      18252    -5.2942431101e+05 Pr: 354(6864) 17.0s
+      23922    -5.2722401947e+05 Pr: 338(4924); Du: 0(8.3272e-08) 22.0s
+      28920    -5.2342098704e+05 Pr: 274(1667); Du: 0(2.17672e-08) 27.1s
+      32741    -5.1294664419e+05 Pr: 360(2199) 32.3s
+      34254    -5.1280832258e+05 Pr: 364(1065.5) 37.6s
+      34967    -5.1278690062e+05 Pr: 51(32.3333) 42.7s
+      35145    -5.1278267001e+05 Pr: 0(0); Du: 0(3.47495e-09) 44.6s
+      35145    -5.1278267001e+05 Pr: 0(0); Du: 0(3.47495e-09) 44.6s
+Model status        : Optimal
+Simplex   iterations: 35145
+Objective value     : -5.1278267001e+05
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :         44.65
+current triples covered by the column set: 400/400
+LP upper bound: 512,782.7 kg
+dive: 400 fixed (512,782.7 kg), 0 free columns
+Model has either no columns or no rows, so ignoring user constraint matrix data and initialising empty matrix
+LP has 1200 rows; 0 cols; 0 nonzeros
+Model status        : Empty
+HiGHS run time      :          0.00
+residual MILP: -0.0 kg (gap inf) -> total 512,782.7 kg
+validator: feasible=True total m_d = 512,782.7 kg (400 transfers)
+Submission written (512,756.4 -> 512,782.7 kg)

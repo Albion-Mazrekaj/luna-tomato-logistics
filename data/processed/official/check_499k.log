@@ -1,0 +1,6 @@
+﻿checked 378 transfers against the official model
+  Earth-orbit check failures: 0  (worst |da|/L, |de|, |di| = 5.52e-16, 3.17e-12, 3.44e-14)
+  impacts: 0; Moon-orbit check failures: 0  (worst 1.47e-08, 4.49e-07, 4.96e-07)
+  duplicate e/l/d ids: 0
+  mass of transfers passing both checks: 499,351.3 kg
+  all checked transfers pass

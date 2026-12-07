@@ -1,0 +1,45 @@
+﻿Pairs to refine: 74 over 25 Moon orbits (workers=11)
+ToF buckets: ((40.0, 70.0), (70.0, 100.0), (100.0, 125.0))
+  [  1/32] l=186 (ELL): 1 pairs, newton 0, built 0/0, best dv nan  [28s]  elapsed 30s
+  [  2/32] l=150 (ELL): 2 pairs, newton 0, built 0/0, best dv nan  [30s]  elapsed 32s
+  [  3/32] l=186 (ELL): 4 pairs, newton 0, built 0/0, best dv nan  [36s]  elapsed 38s
+  [  4/32] l=287 (ELL): 4 pairs, newton 1, built 1/1, best dv 1211  [42s]  elapsed 44s
+  [  5/32] l=290 (ELL): 3 pairs, newton 3, built 2/2, best dv 1225  [44s]  elapsed 46s
+  [  6/32] l=287 (ELL): 4 pairs, newton 2, built 2/2, best dv 1157  [47s]  elapsed 49s
+  [  7/32] l=150 (ELL): 4 pairs, newton 1, built 1/1, best dv 1240  [48s]  elapsed 50s
+  [  8/32] l=242 (ELL): 2 pairs, newton 5, built 3/3, best dv 1195  [48s]  elapsed 51s
+  [  9/32] l=189 (ELL): 1 pairs, newton 0, built 0/0, best dv nan  [24s]  elapsed 57s
+  [ 10/32] l=189 (ELL): 4 pairs, newton 0, built 0/0, best dv nan  [33s]  elapsed 62s
+  [ 11/32] l=186 (ELL): 4 pairs, newton 1, built 1/1, best dv 1186  [64s]  elapsed 67s
+  [ 12/32] l=242 (ELL): 4 pairs, newton 7, built 4/4, best dv 1175  [64s]  elapsed 67s
+  [ 13/32] l=216 (ELL): 3 pairs, newton 0, built 0/0, best dv nan  [31s]  elapsed 77s
+  [ 14/32] l=275 (ELL): 4 pairs, newton 0, built 0/0, best dv nan  [34s]  elapsed 78s
+  [ 15/32] l=234 (ELL): 3 pairs, newton 0, built 0/0, best dv nan  [32s]  elapsed 81s
+  [ 16/32] l=290 (ELL): 4 pairs, newton 9, built 5/5, best dv 1220  [81s]  elapsed 84s
+  [ 17/32] l=262 (ELL): 2 pairs, newton 0, built 0/0, best dv nan  [30s]  elapsed 87s
+  [ 18/32] l=174 (ELL): 1 pairs, newton 0, built 0/0, best dv nan  [25s]  elapsed 88s
+  [ 19/32] l=217 (ELL): 1 pairs, newton 2, built 1/1, best dv 1225  [30s]  elapsed 96s
+  [ 20/32] l=165 (ELL): 4 pairs, newton 6, built 4/4, best dv 1209  [59s]  elapsed 96s
+  [ 21/32] l=170 (ELL): 1 pairs, newton 1, built 1/1, best dv 1220  [34s]  elapsed 101s
+  [ 22/32] l=286 (ELL): 1 pairs, newton 0, built 0/0, best dv nan  [24s]  elapsed 102s
+  [ 23/32] l=164 (ELL): 1 pairs, newton 0, built 0/0, best dv nan  [23s]  elapsed 107s
+  [ 24/32] l=212 (ELL): 2 pairs, newton 4, built 4/4, best dv 1160  [60s]  elapsed 110s
+  [ 25/32] l=225 (ELL): 1 pairs, newton 0, built 0/0, best dv nan  [23s]  elapsed 111s
+  [ 26/32] l=202 (ELL): 1 pairs, newton 1, built 1/1, best dv 1159  [34s]  elapsed 112s
+python.exe : 
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+At line:1 char:408
++ ... FFERED="1"; & $py main_lowenergy.py refine --pairs data\processed\pai ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\<user>...scalar multiply:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  q = (xf - fulc) * (fx - fnfc)
+  [ 27/32] l=282 (ELL): 1 pairs, newton 3, built 1/1, best dv 1185  [32s]  elapsed 113s
+  [ 28/32] l=156 (ELL): 1 pairs, newton 0, built 0/0, best dv nan  [20s]  elapsed 116s
+  [ 29/32] l=227 (ELL): 1 pairs, newton 0, built 0/0, best dv nan  [20s]  elapsed 116s
+  [ 30/32] l=205 (ELL): 3 pairs, newton 5, built 5/5, best dv 1156  [67s]  elapsed 117s
+  [ 31/32] l=185 (ELL): 1 pairs, newton 0, built 0/0, best dv nan  [16s]  elapsed 117s
+  [ 32/32] l=243 (ELL): 1 pairs, newton 1, built 1/1, best dv 1183  [32s]  elapsed 118s
+Done: 37 new variants; 29 pairs in data\processed\trajectories_le21.json

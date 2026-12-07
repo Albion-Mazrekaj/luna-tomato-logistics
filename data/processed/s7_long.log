@@ -1,0 +1,26 @@
+Pairs to refine: 23 over 23 Moon orbits (workers=4)
+ToF buckets: ((50.0, 85.0), (85.0, 125.0))
+  [  1/23] l=232 (ELL): 1 pairs, newton 7, built 2/2, best dv 3049  [37s]  elapsed 40s
+  [  2/23] l=283 (ELL): 1 pairs, newton 16, built 2/2, best dv 3021  [42s]  elapsed 45s
+  [  3/23] l=162 (ELL): 1 pairs, newton 13, built 2/2, best dv 2974  [45s]  elapsed 48s
+  [  4/23] l=259 (ELL): 1 pairs, newton 9, built 2/2, best dv 3162  [47s]  elapsed 49s
+  [  5/23] l=251 (ELL): 1 pairs, newton 19, built 2/2, best dv 2981  [23s]  elapsed 72s
+  [  6/23] l=169 (ELL): 1 pairs, newton 12, built 2/2, best dv 2999  [37s]  elapsed 77s
+  [  7/23] l=223 (ELL): 1 pairs, newton 13, built 2/2, best dv 3089  [40s]  elapsed 85s
+  [  8/23] l=241 (ELL): 1 pairs, newton 10, built 2/2, best dv 3060  [46s]  elapsed 93s
+  [  9/23] l=280 (ELL): 1 pairs, newton 14, built 2/2, best dv 3084  [31s]  elapsed 102s
+  [ 10/23] l=268 (ELL): 1 pairs, newton 11, built 2/2, best dv 905  [47s]  elapsed 123s
+  [ 11/23] l=155 (ELL): 1 pairs, newton 13, built 2/2, best dv 3176  [34s]  elapsed 127s
+  [ 12/23] l=197 (ELL): 1 pairs, newton 12, built 2/2, best dv 3258  [42s]  elapsed 144s
+  [ 13/23] l=274 (ELL): 1 pairs, newton 14, built 2/2, best dv 3152  [33s]  elapsed 157s
+  [ 14/23] l=176 (ELL): 1 pairs, newton 8, built 2/2, best dv 3070  [43s]  elapsed 170s
+  [ 15/23] l=168 (ELL): 1 pairs, newton 9, built 2/2, best dv 3237  [45s]  elapsed 189s
+  [ 16/23] l=271 (ELL): 1 pairs, newton 15, built 2/2, best dv 1020  [125s]  elapsed 209s
+  [ 17/23] l=277 (ELL): 1 pairs, newton 13, built 2/2, best dv 3211  [53s]  elapsed 209s
+  [ 18/23] l=158 (ELL): 1 pairs, newton 5, built 2/2, best dv 3208  [49s]  elapsed 219s
+  [ 19/23] l=260 (ELL): 1 pairs, newton 8, built 2/2, best dv 2995  [44s]  elapsed 253s
+  [ 20/23] l=222 (ELL): 1 pairs, newton 14, built 2/2, best dv 3136  [45s]  elapsed 254s
+  [ 21/23] l=193 (ELL): 1 pairs, newton 12, built 2/2, best dv 3011  [70s]  elapsed 259s
+  [ 22/23] l=239 (ELL): 1 pairs, newton 15, built 2/2, best dv 3204  [46s]  elapsed 265s
+  [ 23/23] l=190 (ELL): 1 pairs, newton 17, built 2/2, best dv 3166  [15s]  elapsed 268s
+Done: 46 new variants; 23 pairs in data\processed\trajectories_le13.json

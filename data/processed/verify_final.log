@@ -1,0 +1,9 @@
+﻿problem: advanced | vector length: 8400
+validator: feasible=True  total m_d = 515,131.4 kg  transfers=400  global errors=[]
+  unique e: True
+  unique l: True
+  unique d: True
+  t0+T1+T2 max = 176.4 d (<= 200), min time 0.0328
+  ToF days: median 84.8, max 153.6; >60 d: 285
+robustness @1e-13: 400/400 transfers within 1e-6 (worst a/e/i deviation 4.96e-07)
+classes: {('GEO', 'ELL'): 20, ('LEO', 'ELL'): 109, ('LEO', 'LLO'): 150, ('LEO', 'HLO'): 100, ('GTO', 'ELL'): 21}

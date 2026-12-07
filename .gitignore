@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.claude/
+
+# Old zipped copies of the code (duplicates of the repository itself)
+code_snapshot.zip

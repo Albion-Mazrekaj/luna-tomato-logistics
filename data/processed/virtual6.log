@@ -1,0 +1,174 @@
+﻿screened lib2: 380x377 in 17s
+screened lib3: 380x365 in 35s
+screened libhm: 380x100 in 47s
+screened libhm2: 380x100 in 57s
+virtual variants: 44411; pool 53355
+3486934 columns
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+LP has 1200 rows; 3486934 cols; 10460802 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [3e+01, 3e+03]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+1200 rows, 3486934 cols, 10460802 nonzeros 0s
+1200 rows, 3486896 cols, 10460688 nonzeros 8s
+Presolve reductions: rows 1200(-0); columns 3486896(-38); nonzeros 10460688(-114) 
+Solving the presolved LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 17.9s
+         99    -1.1925197464e+09 Pr: 1101(2.81245e+06) 148.5s
+        207    -2.0927740381e+08 Pr: 949(566617) 160.4s
+       1217    -8.5885833540e+05 Pr: 219(2586); Du: 0(4.0882e-08) 165.7s
+       1930    -8.0641802104e+05 Pr: 238(1630) 171.3s
+       2674    -7.8979997683e+05 Pr: 254(3061) 176.8s
+       3720    -7.6663600143e+05 Pr: 266(4170) 182.4s
+       4238    -6.4735128821e+05 Pr: 258(9457) 189.4s
+       5065    -6.2472097482e+05 Pr: 299(6881) 194.7s
+       5858    -6.1518747937e+05 Pr: 291(5885) 199.9s
+       6547    -5.9096056238e+05 Pr: 292(3740) 205.3s
+       7380    -5.7371172742e+05 Pr: 268(7632) 210.9s
+       8231    -5.6779205051e+05 Pr: 296(5358) 216.0s
+       8953    -5.6295543912e+05 Pr: 296(2654) 221.7s
+       9790    -5.6107538482e+05 Pr: 321(4459) 227.0s
+      10812    -5.5838131148e+05 Pr: 296(4146) 232.8s
+      11831    -5.5310947228e+05 Pr: 308(5363) 237.8s
+      12884    -5.4875905941e+05 Pr: 325(2362) 243.2s
+      14111    -5.4644017967e+05 Pr: 324(3605) 249.0s
+      15030    -5.4566842254e+05 Pr: 291(3470) 254.4s
+      16083    -5.4358168548e+05 Pr: 284(1605) 260.0s
+      17103    -5.4274089741e+05 Pr: 296(2563) 266.1s
+      18154    -5.4169980430e+05 Pr: 305(2201) 271.3s
+      18931    -5.4113081980e+05 Pr: 327(2503) 276.4s
+      19913    -5.4007128917e+05 Pr: 354(2699) 281.5s
+      21023    -5.3937524289e+05 Pr: 324(3324) 287.3s
+      21980    -5.3910169111e+05 Pr: 324(4167) 293.0s
+      22943    -5.3858981426e+05 Pr: 329(3563) 298.6s
+      23758    -5.3825741618e+05 Pr: 328(3578) 303.7s
+      24734    -5.3785121517e+05 Pr: 344(4816) 309.6s
+      25727    -5.3737578441e+05 Pr: 287(5518) 315.0s
+      26704    -5.3699215233e+05 Pr: 311(4058) 321.0s
+      27477    -5.3671463759e+05 Pr: 338(4813) 326.4s
+      28287    -5.3638003450e+05 Pr: 326(3684) 331.7s
+      29086    -5.3620706628e+05 Pr: 316(3604) 337.1s
+      30099    -5.3601351536e+05 Pr: 302(4019) 342.4s
+      31126    -5.3585606351e+05 Pr: 349(9070) 347.7s
+      32012    -5.3551118473e+05 Pr: 317(7891) 352.8s
+      32882    -5.3515583889e+05 Pr: 305(7254) 358.6s
+      33752    -5.3411279196e+05 Pr: 286(6465) 364.4s
+      34568    -5.3374660859e+05 Pr: 283(8030) 369.5s
+      35223    -5.3358764794e+05 Pr: 315(14571) 374.7s
+      35884    -5.3341994074e+05 Pr: 333(10049) 380.1s
+      36597    -5.3320739883e+05 Pr: 317(8685) 385.1s
+      37286    -5.3307330475e+05 Pr: 365(8274) 390.1s
+      38121    -5.3289690271e+05 Pr: 296(5928) 396.0s
+      39016    -5.3273088969e+05 Pr: 309(4249) 401.7s
+      39876    -5.3256784306e+05 Pr: 305(9667) 407.7s
+      40564    -5.3249184561e+05 Pr: 310(4289); Du: 0(2.13771e-08) 413.1s
+      41411    -5.3239419532e+05 Pr: 316(11443.5); Du: 0(2.27374e-13) 419.2s
+      42289    -5.3201612839e+05 Pr: 319(3631) 425.3s
+      43183    -5.3172091461e+05 Pr: 293(4082) 430.8s
+      44073    -5.3154131318e+05 Pr: 345(5276) 436.6s
+      44959    -5.3139525502e+05 Pr: 335(8872) 442.1s
+      45842    -5.3126668664e+05 Pr: 368(8558) 447.5s
+      46699    -5.3114042517e+05 Pr: 344(8959); Du: 0(1.29328e-08) 452.8s
+      47762    -5.3103807562e+05 Pr: 357(4689); Du: 0(1.29328e-08) 458.5s
+      48681    -5.3081151608e+05 Pr: 357(6656); Du: 0(1.29328e-08) 464.2s
+      49530    -5.3071823931e+05 Pr: 345(5205) 469.3s
+      50413    -5.3058730274e+05 Pr: 327(7572) 474.8s
+      51291    -5.3035203549e+05 Pr: 334(6594) 480.0s
+      52125    -5.2996247877e+05 Pr: 311(16191) 485.5s
+      53027    -5.2985045211e+05 Pr: 307(4478) 491.1s
+      53912    -5.2978945505e+05 Pr: 309(8026) 496.5s
+      54613    -5.2971950229e+05 Pr: 322(4385) 501.9s
+      55472    -5.2962164490e+05 Pr: 315(5418) 507.8s
+      56185    -5.2955651366e+05 Pr: 347(6068); Du: 0(9.83418e-08) 513.1s
+      57213    -5.2949930430e+05 Pr: 312(4705); Du: 0(2.27374e-13) 519.3s
+      58111    -5.2944983542e+05 Pr: 284(8586) 524.8s
+      59009    -5.2939879700e+05 Pr: 268(5402) 530.5s
+      59883    -5.2919205822e+05 Pr: 312(11683) 535.9s
+      60585    -5.2902209355e+05 Pr: 290(7727) 541.0s
+      61477    -5.2896128592e+05 Pr: 303(11955) 547.1s
+      62508    -5.2879557600e+05 Pr: 328(5511) 552.8s
+      63569    -5.2874255881e+05 Pr: 291(9675) 559.0s
+      64474    -5.2863107099e+05 Pr: 298(5186) 564.3s
+      65172    -5.2859772036e+05 Pr: 316(3399) 569.7s
+      66022    -5.2855872081e+05 Pr: 297(8555) 575.5s
+      66873    -5.2850168399e+05 Pr: 300(4474) 581.4s
+      67699    -5.2838510813e+05 Pr: 289(4541) 587.1s
+      68599    -5.2830032317e+05 Pr: 314(6686); Du: 0(2.54943e-08) 593.0s
+      69485    -5.2821825778e+05 Pr: 293(4316) 598.8s
+      69703    -5.2819350571e+05 600.3s
+Model status        : Time limit reached
+Simplex   iterations: 69703
+Objective value     : -5.2819038520e+05
+HiGHS run time      :        600.36
+LP (real + virtual): 528,190.4 kg
+MIP has 1200 rows; 22561 cols; 67683 nonzeros; 22561 integer variables (22561 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [2e+02, 3e+03]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+1200 rows, 22561 cols, 67683 nonzeros 0s
+240 rows, 15366 cols, 46098 nonzeros 0s
+232 rows, 14561 cols, 43580 nonzeros 0s
+Presolve reductions: rows 232(-968); columns 14561(-8000); nonzeros 43580(-24103) 
+
+Solving MIP model with:
+   232 rows
+   14561 cols (14561 binary, 0 integer, 0 implied int., 0 continuous, 0 domain fixed)
+   43580 nonzeros
+   Thread count: 10 available cores, 12 logical processors, using up to 2 workers across 2 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ z       0       0         0   0.00%   -inf            0                  Large        0      0      0         0     1.7s
+ J       0       0         0   0.00%   -inf            -1006.629914       Large        0      0      0         0     2.3s
+ S       0       0         0   0.00%   -191001.999943  -51022.51637     274.35%        0      0      0         0     2.6s
+ R       0       0         0   0.00%   -87600.829423   -51913.865255     68.74%        0      0      0      1462     2.6s
+ L       0       0         0   0.00%   -87599.009105   -87599.009105      0.00%       14      5      0      1490     3.9s
+         1       0         1 100.00%   -87599.009105   -87599.009105      0.00%       14      5      0      2290     4.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      -87599.009105
+  Dual bound        -87599.009105
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      3.51
+  Solution status   feasible
+                    -87599.009105 (objective)
+  Timing            3.95
+                    2.04 (Presolve)
+                        MIP    time [calls] = 1.57 [1]
+                        subMIP time [calls] = 0.47 [1]
+                    1.91 (Solve)
+                        MIP    time [calls] = 1.42 [1]
+                        subMIP time [calls] = 0.48 [1]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [1]
+  Max sub-MIP depth 2
+  Nodes             1
+  Repair LPs        0
+  LP iterations     2290
+                    0 (strong br.)
+                    28 (separation)
+                    800 (heuristics)
+dive (real + virtual): 346,633.2 kg
+[lib2] virtual pairs used by the dive: 13, extra LP-support pairs: 19 -> data\processed\pairs_v6_lib2.json
+[lib3] virtual pairs used by the dive: 11, extra LP-support pairs: 23 -> data\processed\pairs_v6_lib3.json
+[libhm] virtual pairs used by the dive: 34, extra LP-support pairs: 75 -> data\processed\pairs_v6_libhm.json
+[libhm2] virtual pairs used by the dive: 18, extra LP-support pairs: 48 -> data\processed\pairs_v6_libhm2.json
+[base] virtual pairs used by the dive: 0, extra LP-support pairs: 0 -> data\processed\pairs_v6_base.json

@@ -1,0 +1,75 @@
+﻿48 pairs with a focused GEO library
+  [1/48] e=262 l=181: +2 (1203/70d, 1220/52d)  [51s] elapsed 53s
+  [2/48] e=260 l=232: +2 (1210/74d, 1215/59d)  [56s] elapsed 59s
+  [3/48] e=261 l=152: +3 (1165/93d, 1190/72d, 1228/49d)  [58s] elapsed 60s
+  [4/48] e=260 l=229: +2 (1205/85d, 1257/50d)  [59s] elapsed 61s
+  [5/48] e=261 l=216: +2 (1165/93d, 1223/40d)  [61s] elapsed 63s
+  [6/48] e=261 l=275: +3 (1160/93d, 1205/86d, 1206/69d)  [62s] elapsed 64s
+  [7/48] e=262 l=229: +3 (1166/98d, 1206/85d, 1238/66d)  [59s] elapsed 112s
+  [8/48] e=262 l=287: +3 (1226/94d, 1232/88d, 1239/60d)  [58s] elapsed 117s
+  [9/48] e=262 l=290: +2 (1200/71d, 1239/40d)  [57s] elapsed 117s
+python.exe : 
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+At line:1 char:967
++ ... _geo2.json; & $py tools\gtogeo\run_geo_focus.py data\processed\pairs_ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\<user>...scalar multiply:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  q = (xf - fulc) * (fx - fnfc)
+  [10/48] e=263 l=152: +2 (1165/93d, 1217/49d)  [59s] elapsed 120s
+  [11/48] e=263 l=242: +3 (1186/77d, 1186/76d, 1215/59d)  [58s] elapsed 122s
+  [12/48] e=264 l=212: +3 (1216/98d, 1227/89d, 1272/40d)  [59s] elapsed 123s
+  [13/48] e=266 l=181: +2 (1233/52d, 1249/32d)  [48s] elapsed 165s
+  [14/48] e=264 l=224: +3 (1222/91d, 1223/73d, 1276/41d)  [60s] elapsed 172s
+  [15/48] e=264 l=242: +2 (1261/80d, 1262/60d)  [57s] elapsed 174s
+  [16/48] e=266 l=287: +2 (1238/94d, 1252/60d)  [59s] elapsed 179s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+  [17/48] e=267 l=164: +2 (1172/94d, 1214/50d)  [61s] elapsed 184s
+  [18/48] e=266 l=299: +2 (1201/96d, 1258/70d)  [64s] elapsed 185s
+  [19/48] e=267 l=287: +1 (1165/93d)  [52s] elapsed 216s
+  [20/48] e=268 l=229: +2 (1205/85d, 1256/40d)  [59s] elapsed 231s
+  [21/48] e=268 l=232: +3 (1206/87d, 1207/78d, 1239/69d)  [60s] elapsed 234s
+  [22/48] e=269 l=216: +2 (1210/77d, 1219/69d)  [54s] elapsed 238s
+  [23/48] e=268 l=299: +3 (1188/101d, 1201/83d, 1242/69d)  [60s] elapsed 239s
+  [24/48] e=269 l=217: +3 (1162/93d, 1196/88d, 1232/41d)  [61s] elapsed 246s
+  [25/48] e=270 l=185: +2 (1162/97d, 1210/59d)  [57s] elapsed 274s
+  [26/48] e=271 l=212: +3 (1234/95d, 1252/84d, 1265/41d)  [58s] elapsed 289s
+  [27/48] e=271 l=229: +2 (1213/84d, 1263/61d)  [60s] elapsed 295s
+  [28/48] e=272 l=164: +2 (1211/85d, 1231/60d)  [61s] elapsed 300s
+  [29/48] e=271 l=242: +3 (1221/97d, 1256/80d, 1257/60d)  [63s] elapsed 301s
+  [30/48] e=272 l=282: +3 (1179/95d, 1205/94d, 1236/60d)  [60s] elapsed 305s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+  [31/48] e=273 l=232: +3 (1190/97d, 1206/78d, 1250/50d)  [58s] elapsed 332s
+  [32/48] e=273 l=242: +2 (1240/96d, 1247/60d)  [63s] elapsed 351s
+  [33/48] e=274 l=181: +2 (1156/94d, 1221/52d)  [52s] elapsed 353s
+  [34/48] e=275 l=152: +1 (1241/31d)  [48s] elapsed 353s
+  [35/48] e=273 l=255: +3 (1177/100d, 1207/88d, 1243/60d)  [61s] elapsed 356s
+  [36/48] e=274 l=282: +3 (1179/93d, 1209/80d, 1230/69d)  [62s] elapsed 363s
+  [37/48] e=275 l=174: +1 (1234/31d)  [52s] elapsed 384s
+  [38/48] e=275 l=283: +1 (1240/96d)  [51s] elapsed 403s
+  [39/48] e=276 l=212: +3 (1214/89d, 1245/84d, 1258/40d)  [61s] elapsed 414s
+  [40/48] e=276 l=224: +2 (1209/91d, 1262/41d)  [64s] elapsed 418s
+  [41/48] e=277 l=150: +2 (1210/59d, 1216/59d)  [59s] elapsed 422s
+  [42/48] e=276 l=236: +3 (1208/98d, 1240/87d, 1251/50d)  [67s] elapsed 423s
+  [43/48] e=277 l=152: +2 (1190/72d, 1232/49d)  [63s] elapsed 447s
+  [44/48] e=278 l=160: +3 (1223/101d, 1241/91d, 1254/50d)  [66s] elapsed 469s
+  [45/48] e=278 l=202: +2 (1210/70d, 1233/61d)  [57s] elapsed 471s
+  [46/48] e=278 l=290: +3 (1197/89d, 1198/71d, 1237/40d)  [55s] elapsed 477s
+  [47/48] e=279 l=283: +2 (1205/91d, 1224/59d)  [56s] elapsed 479s
+  [48/48] e=278 l=212: +3 (1169/99d, 1218/87d, 1236/69d)  [63s] elapsed 481s
+done

@@ -1,0 +1,9 @@
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E741", "E731"]  # `l` is the Moon-orbit id by problem convention
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

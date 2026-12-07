@@ -1,0 +1,42 @@
+﻿caches: trajectories_official.json
+pool 4786 variants, 421597 columns  [0s]
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+LP has 1196 rows; 421597 cols; 1264791 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [1e+02, 3e+03]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+1196 rows, 421597 cols, 1264791 nonzeros 0s
+Initial sweep identifies 21 + 0 + 0 = 21 / 1196 empty + singleton + redundant rows
+1135 rows, 421597 cols, 1261246 nonzeros 1s
+Presolve reductions: rows 1135(-61); columns 421597(-0); nonzeros 1261246(-3545) 
+Solving the presolved LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 1.9s
+       2672    -5.8221512427e+05 Pr: 246(983) 6.9s
+       9073    -5.0128902244e+05 Pr: 215(555) 11.9s
+      10970    -4.9935133067e+05 Pr: 0(0); Du: 0(3.428e-09) 16.7s
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Model status        : Optimal
+Simplex   iterations: 10970
+Objective value     : -4.9935133067e+05
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :         16.89
+current triples covered by the column set: 343/343
+LP upper bound: 499,351.3 kg
+dive: 378 fixed (499,351.3 kg), 0 free columns
+Model has either no columns or no rows, so ignoring user constraint matrix data and initialising empty matrix
+LP has 1196 rows; 0 cols; 0 nonzeros
+Model status        : Empty
+HiGHS run time      :          0.00
+  (MILP returned no feasible solution; ignoring its column values)
+residual MILP: 0.0 kg (gap inf) -> total 499,351.3 kg
+dive selection: 378 transfers, 499,351.3 kg
+validator: feasible=True total m_d = 499,351.3 kg (378 transfers)
+Submission written (441,697.5 -> 499,351.3 kg)

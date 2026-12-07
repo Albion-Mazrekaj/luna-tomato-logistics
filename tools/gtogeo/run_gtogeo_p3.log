@@ -1,0 +1,209 @@
+﻿Pass 3: 164 new pairs over 66 distinct l
+python.exe : 
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+At line:1 char:694
++ ... _long.log"; & $py "$sp\run_gtogeo_p3.py" 4 *> "$sp\run_gtogeo_p3.log" ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\<user>...scalar subtract:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+  [1/164] e=230 l=259: 3 variants, best 985.4 m/s  [31s]  elapsed 34s
+  [2/164] e=230 l=207: 3 variants, best 971.2 m/s  [32s]  elapsed 35s
+  [3/164] e=230 l=169: 3 variants, best 996.0 m/s  [37s]  elapsed 40s
+  [4/164] e=230 l=240: 4 variants, best 997.1 m/s  [43s]  elapsed 45s
+  [5/164] e=260 l=205: 1 variants, best 1256.5 m/s  [25s]  elapsed 60s
+  [6/164] e=260 l=161: 3 variants, best 1266.8 m/s  [26s]  elapsed 60s
+  [7/164] e=260 l=255: 2 variants, best 1251.6 m/s  [26s]  elapsed 66s
+  [8/164] e=260 l=267: 3 variants, best 1278.1 m/s  [28s]  elapsed 73s
+  [9/164] e=261 l=189: 1 variants, best 1225.0 m/s  [24s]  elapsed 84s
+  [10/164] e=261 l=152: 3 variants, best 1228.4 m/s  [25s]  elapsed 85s
+  [11/164] e=261 l=216: 1 variants, best 1228.8 m/s  [24s]  elapsed 90s
+  [12/164] e=261 l=242: 1 variants, best 1231.2 m/s  [25s]  elapsed 98s
+  [13/164] e=262 l=174: 2 variants, best 1247.7 m/s  [28s]  elapsed 112s
+  [14/164] e=262 l=185: 1 variants, best 1256.5 m/s  [28s]  elapsed 113s
+  [15/164] e=262 l=212: 1 variants, best 1243.6 m/s  [29s]  elapsed 119s
+  [16/164] e=262 l=225: 2 variants, best 1253.4 m/s  [26s]  elapsed 124s
+  [17/164] e=263 l=202: 2 variants, best 1224.0 m/s  [25s]  elapsed 138s
+  [18/164] e=263 l=189: 1 variants, best 1227.4 m/s  [26s]  elapsed 138s
+  [19/164] e=263 l=267: 2 variants, best 1220.3 m/s  [25s]  elapsed 144s
+  [20/164] e=263 l=287: 1 variants, best 1225.5 m/s  [26s]  elapsed 150s
+  [21/164] e=264 l=186: 2 variants, best 1269.1 m/s  [26s]  elapsed 164s
+  [22/164] e=264 l=224: 4 variants, best 1306.3 m/s  [30s]  elapsed 168s
+  [23/164] e=264 l=229: 4 variants, best 1270.4 m/s  [31s]  elapsed 175s
+  [24/164] e=264 l=242: 2 variants, best 1275.5 m/s  [28s]  elapsed 178s
+  [25/164] e=265 l=150: 1 variants, best 1220.3 m/s  [25s]  elapsed 189s
+  [26/164] e=265 l=152: 3 variants, best 1225.4 m/s  [28s]  elapsed 196s
+  [27/164] e=265 l=242: 1 variants, best 1221.9 m/s  [27s]  elapsed 202s
+  [28/164] e=265 l=270: 1 variants, best 1221.9 m/s  [25s]  elapsed 204s
+  [29/164] e=266 l=186: 3 variants, best 1267.7 m/s  [28s]  elapsed 217s
+  [30/164] e=266 l=212: 1 variants, best 1259.0 m/s  [27s]  elapsed 223s
+  [31/164] e=266 l=252: 2 variants, best 1268.9 m/s  [25s]  elapsed 227s
+  [32/164] e=266 l=286: 2 variants, best 1278.8 m/s  [28s]  elapsed 231s
+  [33/164] e=267 l=151: 2 variants, best 1221.2 m/s  [25s]  elapsed 242s
+  [34/164] e=267 l=225: 2 variants, best 1223.0 m/s  [26s]  elapsed 249s
+  [35/164] e=267 l=232: 2 variants, best 1225.1 m/s  [26s]  elapsed 253s
+  [36/164] e=267 l=282: 2 variants, best 1226.3 m/s  [25s]  elapsed 256s
+  [37/164] e=268 l=161: 3 variants, best 1277.3 m/s  [28s]  elapsed 270s
+  [38/164] e=268 l=205: 1 variants, best 1256.7 m/s  [25s]  elapsed 274s
+  [39/164] e=268 l=287: 1 variants, best 1259.5 m/s  [28s]  elapsed 281s
+  [40/164] e=268 l=290: 2 variants, best 1252.8 m/s  [26s]  elapsed 283s
+  [41/164] e=269 l=152: 3 variants, best 1236.2 m/s  [29s]  elapsed 299s
+  [42/164] e=269 l=170: 1 variants, best 1246.0 m/s  [27s]  elapsed 301s
+  [43/164] e=269 l=217: 2 variants, best 1244.6 m/s  [26s]  elapsed 307s
+  [44/164] e=269 l=286: 2 variants, best 1258.2 m/s  [27s]  elapsed 310s
+  [45/164] e=270 l=150: 2 variants, best 1221.6 m/s  [27s]  elapsed 326s
+  [46/164] e=270 l=152: 2 variants, best 1228.4 m/s  [29s]  elapsed 330s
+  [47/164] e=270 l=189: 1 variants, best 1222.6 m/s  [24s]  elapsed 331s
+  [48/164] e=270 l=227: 2 variants, best 1223.6 m/s  [26s]  elapsed 336s
+  [49/164] e=271 l=193: 2 variants, best 1277.1 m/s  [27s]  elapsed 353s
+  [50/164] e=271 l=234: 3 variants, best 1263.4 m/s  [28s]  elapsed 359s
+  [51/164] e=271 l=224: 3 variants, best 1307.6 m/s  [31s]  elapsed 362s
+  [52/164] e=271 l=242: 4 variants, best 1266.1 m/s  [29s]  elapsed 365s
+  [53/164] e=272 l=189: 2 variants, best 1248.5 m/s  [25s]  elapsed 378s
+  [54/164] e=272 l=202: 1 variants, best 1255.1 m/s  [28s]  elapsed 387s
+  [55/164] e=272 l=216: 2 variants, best 1257.9 m/s  [27s]  elapsed 388s
+  [56/164] e=272 l=234: 1 variants, best 1250.6 m/s  [27s]  elapsed 391s
+  [57/164] e=273 l=153: 3 variants, best 1271.0 m/s  [28s]  elapsed 406s
+  [58/164] e=273 l=205: 1 variants, best 1254.9 m/s  [28s]  elapsed 416s
+  [59/164] e=273 l=202: 2 variants, best 1252.8 m/s  [30s]  elapsed 417s
+  [60/164] e=273 l=286: 2 variants, best 1264.3 m/s  [32s]  elapsed 424s
+  [61/164] e=274 l=170: 2 variants, best 1240.3 m/s  [29s]  elapsed 435s
+  [62/164] e=274 l=193: 2 variants, best 1244.6 m/s  [25s]  elapsed 441s
+  [63/164] e=274 l=217: 2 variants, best 1234.9 m/s  [27s]  elapsed 444s
+  [64/164] e=274 l=251: 2 variants, best 1242.3 m/s  [26s]  elapsed 450s
+  [65/164] e=275 l=254: 2 variants, best 1246.3 m/s  [27s]  elapsed 461s
+  [66/164] e=275 l=267: 1 variants, best 1250.0 m/s  [26s]  elapsed 467s
+  [67/164] e=275 l=270: 1 variants, best 1237.6 m/s  [26s]  elapsed 470s
+  [68/164] e=275 l=282: 2 variants, best 1274.3 m/s  [27s]  elapsed 477s
+  [69/164] e=276 l=185: 3 variants, best 1275.7 m/s  [31s]  elapsed 492s
+  [70/164] e=276 l=186: 3 variants, best 1261.1 m/s  [29s]  elapsed 495s
+  [71/164] e=276 l=229: 4 variants, best 1256.7 m/s  [31s]  elapsed 501s
+  [72/164] e=276 l=267: 4 variants, best 1253.7 m/s  [32s]  elapsed 509s
+  [73/164] e=277 l=216: 2 variants, best 1231.7 m/s  [24s]  elapsed 516s
+  [74/164] e=277 l=225: 2 variants, best 1228.9 m/s  [28s]  elapsed 523s
+  [75/164] e=277 l=227: 1 variants, best 1227.7 m/s  [25s]  elapsed 526s
+  [76/164] e=277 l=270: 2 variants, best 1229.1 m/s  [26s]  elapsed 535s
+  [77/164] e=278 l=185: 2 variants, best 1250.9 m/s  [27s]  elapsed 543s
+  [78/164] e=278 l=254: 1 variants, best 1242.4 m/s  [24s]  elapsed 550s
+  [79/164] e=278 l=193: 2 variants, best 1249.9 m/s  [29s]  elapsed 552s
+  [80/164] e=278 l=290: 2 variants, best 1247.6 m/s  [30s]  elapsed 565s
+  [81/164] e=279 l=150: 2 variants, best 1225.0 m/s  [26s]  elapsed 569s
+  [82/164] e=279 l=227: 1 variants, best 1229.8 m/s  [26s]  elapsed 576s
+  [83/164] e=279 l=270: 2 variants, best 1226.8 m/s  [27s]  elapsed 579s
+  [84/164] e=279 l=282: 3 variants, best 1234.2 m/s  [29s]  elapsed 594s
+  [85/164] e=280 l=205: 4 variants, best 1149.0 m/s  [44s]  elapsed 614s
+  [86/164] e=280 l=255: 4 variants, best 1163.2 m/s  [40s]  elapsed 619s
+  [87/164] e=280 l=252: 4 variants, best 1228.6 m/s  [50s]  elapsed 626s
+  [88/164] e=280 l=287: 3 variants, best 1167.6 m/s  [40s]  elapsed 634s
+  [89/164] e=281 l=193: 4 variants, best 997.4 m/s  [31s]  elapsed 644s
+  [90/164] e=281 l=227: 3 variants, best 988.7 m/s  [32s]  elapsed 650s
+  [91/164] e=281 l=262: 4 variants, best 980.6 m/s  [32s]  elapsed 659s
+  [92/164] e=281 l=268: 4 variants, best 1001.7 m/s  [31s]  elapsed 665s
+  [93/164] e=282 l=154: 3 variants, best 1019.3 m/s  [31s]  elapsed 675s
+  [94/164] e=282 l=201: 3 variants, best 1009.7 m/s  [34s]  elapsed 685s
+  [95/164] e=282 l=212: 2 variants, best 1025.4 m/s  [30s]  elapsed 689s
+  [96/164] e=282 l=222: 4 variants, best 1021.6 m/s  [31s]  elapsed 696s
+  [97/164] e=283 l=161: 3 variants, best 1325.9 m/s  [38s]  elapsed 713s
+  [98/164] e=283 l=255: 4 variants, best 1173.3 m/s  [39s]  elapsed 728s
+  [99/164] e=283 l=212: 3 variants, best 1182.5 m/s  [47s]  elapsed 731s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+  [100/164] e=283 l=283: 3 variants, best 1227.1 m/s  [40s]  elapsed 736s
+  [101/164] e=284 l=164: 3 variants, best 1010.4 m/s  [29s]  elapsed 742s
+  [102/164] e=284 l=211: 3 variants, best 1019.9 m/s  [20s]  elapsed 748s
+  [103/164] e=284 l=275: 3 variants, best 1015.0 m/s  [31s]  elapsed 762s
+  [104/164] e=284 l=283: 3 variants, best 1015.5 m/s  [28s]  elapsed 764s
+  [105/164] e=285 l=186: 2 variants, best 1006.4 m/s  [32s]  elapsed 774s
+  [106/164] e=285 l=199: 1 variants, best 1055.1 m/s  [28s]  elapsed 776s
+  [107/164] e=285 l=236: 3 variants, best 1008.0 m/s  [28s]  elapsed 790s
+  [108/164] e=285 l=295: 3 variants, best 1023.7 m/s  [31s]  elapsed 796s
+  [109/164] e=286 l=161: 3 variants, best 1015.4 m/s  [23s]  elapsed 797s
+  [110/164] e=286 l=173: 4 variants, best 1004.2 m/s  [28s]  elapsed 804s
+  [111/164] e=286 l=290: 2 variants, best 1015.2 m/s  [22s]  elapsed 818s
+  [112/164] e=286 l=268: 4 variants, best 1011.7 m/s  [32s]  elapsed 822s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+  [113/164] e=287 l=170: 4 variants, best 981.8 m/s  [36s]  elapsed 833s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+  [114/164] e=287 l=259: 3 variants, best 989.7 m/s  [20s]  elapsed 837s
+  [115/164] e=287 l=238: 3 variants, best 1002.8 m/s  [38s]  elapsed 841s
+  [116/164] e=287 l=278: 3 variants, best 1001.5 m/s  [31s]  elapsed 853s
+  [117/164] e=288 l=164: 3 variants, best 1003.1 m/s  [29s]  elapsed 867s
+  [118/164] e=288 l=160: 3 variants, best 995.8 m/s  [35s]  elapsed 868s
+  [119/164] e=288 l=241: 3 variants, best 1011.2 m/s  [28s]  elapsed 869s
+  [120/164] e=288 l=294: 2 variants, best 1051.8 m/s  [29s]  elapsed 882s
+  [121/164] e=289 l=236: 3 variants, best 1016.8 m/s  [25s]  elapsed 895s
+  [122/164] e=289 l=155: 3 variants, best 1012.1 m/s  [30s]  elapsed 896s
+  [123/164] e=289 l=180: 4 variants, best 1018.2 m/s  [30s]  elapsed 898s
+  [124/164] e=289 l=284: 2 variants, best 1066.8 m/s  [29s]  elapsed 911s
+  [125/164] e=290 l=225: 3 variants, best 994.8 m/s  [20s]  elapsed 918s
+  [126/164] e=290 l=202: 4 variants, best 968.0 m/s  [31s]  elapsed 926s
+  [127/164] e=290 l=216: 3 variants, best 980.0 m/s  [31s]  elapsed 928s
+  [128/164] e=291 l=162: 4 variants, best 1002.3 m/s  [20s]  elapsed 938s
+  [129/164] e=290 l=240: 4 variants, best 997.2 m/s  [33s]  elapsed 945s
+  [130/164] e=291 l=185: 2 variants, best 1016.2 m/s  [27s]  elapsed 955s
+  [131/164] e=291 l=163: 2 variants, best 1010.0 m/s  [43s]  elapsed 968s
+  [132/164] e=291 l=257: 4 variants, best 1006.8 m/s  [31s]  elapsed 969s
+  [133/164] e=292 l=181: 4 variants, best 984.1 m/s  [31s]  elapsed 975s
+  [134/164] e=292 l=203: 4 variants, best 1012.3 m/s  [31s]  elapsed 986s
+  [135/164] e=292 l=275: 3 variants, best 1004.5 m/s  [27s]  elapsed 996s
+  [136/164] e=292 l=240: 4 variants, best 1007.3 m/s  [32s]  elapsed 1000s
+  [137/164] e=293 l=236: 3 variants, best 1013.8 m/s  [28s]  elapsed 1004s
+  [138/164] e=293 l=252: 2 variants, best 1015.2 m/s  [29s]  elapsed 1015s
+  [139/164] e=293 l=283: 3 variants, best 1011.7 m/s  [29s]  elapsed 1025s
+  [140/164] e=294 l=150: 3 variants, best 976.5 m/s  [30s]  elapsed 1034s
+  [141/164] e=293 l=295: 3 variants, best 1029.5 m/s  [34s]  elapsed 1034s
+  [142/164] e=294 l=181: 3 variants, best 977.7 m/s  [27s]  elapsed 1042s
+  [143/164] e=294 l=199: 2 variants, best 1059.2 m/s  [30s]  elapsed 1055s
+  [144/164] e=295 l=160: 3 variants, best 1003.2 m/s  [35s]  elapsed 1069s
+  [145/164] e=295 l=164: 3 variants, best 1010.4 m/s  [29s]  elapsed 1071s
+  [146/164] e=294 l=290: 3 variants, best 1009.0 m/s  [38s]  elapsed 1072s
+  [147/164] e=295 l=275: 3 variants, best 1015.0 m/s  [30s]  elapsed 1086s
+  [148/164] e=295 l=283: 3 variants, best 1015.6 m/s  [29s]  elapsed 1098s
+  [149/164] e=296 l=153: 3 variants, best 988.8 m/s  [31s]  elapsed 1101s
+  [150/164] e=296 l=219: 4 variants, best 979.6 m/s  [33s]  elapsed 1105s
+  [151/164] e=296 l=234: 3 variants, best 990.2 m/s  [33s]  elapsed 1119s
+  [152/164] e=296 l=262: 3 variants, best 976.0 m/s  [32s]  elapsed 1130s
+  [153/164] e=297 l=181: 3 variants, best 988.5 m/s  [27s]  elapsed 1132s
+  [154/164] e=297 l=167: 3 variants, best 1019.9 m/s  [36s]  elapsed 1137s
+  [155/164] e=297 l=224: 3 variants, best 1016.2 m/s  [30s]  elapsed 1149s
+  [156/164] e=298 l=162: 4 variants, best 1009.9 m/s  [21s]  elapsed 1153s
+  [157/164] e=297 l=295: 3 variants, best 1015.3 m/s  [33s]  elapsed 1162s
+  [158/164] e=298 l=232: 3 variants, best 981.9 m/s  [28s]  elapsed 1166s
+  [159/164] e=298 l=252: 3 variants, best 1020.2 m/s  [22s]  elapsed 1175s
+  [160/164] e=298 l=243: 2 variants, best 1052.1 m/s  [29s]  elapsed 1178s
+  [161/164] e=299 l=181: 4 variants, best 985.8 m/s  [31s]  elapsed 1194s
+  [162/164] e=299 l=207: 4 variants, best 983.2 m/s  [32s]  elapsed 1197s
+  [163/164] e=299 l=275: 3 variants, best 1006.2 m/s  [26s]  elapsed 1204s
+  [164/164] e=299 l=240: 3 variants, best 1009.0 m/s  [29s]  elapsed 1204s
+done

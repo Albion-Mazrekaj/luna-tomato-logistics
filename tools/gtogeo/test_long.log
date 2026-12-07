@@ -1,0 +1,32 @@
+﻿library l=164: 24811 passes, 42s
+  e=275 screen bin   0- 20d: min est   1293
+  e=275 screen bin  20- 40d: min est   1223
+  e=275 screen bin  40- 60d: min est   1221
+  e=275 screen bin  60- 80d: min est   1220
+  e=275 screen bin  80-101d: min est   1219
+  e=275 bin   0- 20d:  2 conv, best est   1382; built   1382 m/s tof  17.1d robust=True
+  e=275 bin  20- 40d:  3 conv, best est   1243; built   1243 m/s tof  30.9d robust=True
+  e=275 bin  40- 60d:  4 conv, best est   1269; built   1269 m/s tof  41.8d robust=True
+  e=275 bin  60- 80d:  3 conv, best est   1282; built   1282 m/s tof  79.2d robust=True
+  e=275 bin  80-101d:  4 conv, best est   1227; built   1227 m/s tof  85.6d robust=True
+  e=281 screen bin   0- 20d: min est   1012
+  e=281 screen bin  20- 40d: min est   1012
+  e=281 screen bin  40- 60d: min est    951
+  e=281 screen bin  60- 80d: min est    979
+  e=281 screen bin  80-101d: min est    934
+  e=281 bin   0- 20d: 22 conv, best est   1012; built   1012 m/s tof   4.6d robust=True
+  e=281 bin  20- 40d: 25 conv, best est   1005; built   1005 m/s tof  30.8d robust=True
+  e=281 bin  40- 60d: 23 conv, best est    949; built    949 m/s tof  58.0d robust=True
+  e=281 bin  60- 80d: 24 conv, best est    932; built    932 m/s tof  77.9d robust=True
+  e=281 bin  80-101d: 23 conv, best est    934; built    934 m/s tof  83.5d robust=True
+  e=270 screen bin   0- 20d: min est   1295
+  e=270 screen bin  20- 40d: min est   1212
+  e=270 screen bin  40- 60d: min est   1211
+  e=270 screen bin  60- 80d: min est   1200
+  e=270 screen bin  80-101d: min est   1202
+  e=270 bin   0- 20d: 17 conv, best est   1295; built   1295 m/s tof  16.5d robust=True
+  e=270 bin  20- 40d:  8 conv, best est   1232; built   1232 m/s tof  32.2d robust=True
+  e=270 bin  40- 60d: 12 conv, best est   1213; built   1213 m/s tof  49.8d robust=True
+  e=270 bin  60- 80d:  9 conv, best est   1202; built   1202 m/s tof  69.5d robust=True
+  e=270 bin  80-101d: 11 conv, best est   1215; built   1215 m/s tof  94.4d robust=True
+total 253s

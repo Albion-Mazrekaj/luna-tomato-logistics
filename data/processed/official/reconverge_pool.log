@@ -1,0 +1,178 @@
+﻿pool 9684 variants (400 selected); to do: 7477 low-energy, 1807 direct; workers=9
+python.exe : 
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+At line:1 char:331
++ ... ERED = "1"; & "C:\Users\<user>\AppData\Local\Python\pythoncore-3 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\<user>...scalar multiply:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+  [1/614] batch of 24: ok 24  [179s]  total ok 24/24  elapsed 184s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+  [2/614] batch of 24: ok 22  [219s]  total ok 46/48  elapsed 224s
+  [3/614] batch of 24: ok 22  [235s]  total ok 68/72  elapsed 240s
+  [4/614] batch of 24: ok 21  [237s]  total ok 89/96  elapsed 242s
+  [5/614] batch of 24: ok 19  [266s]  total ok 108/120  elapsed 271s
+  [6/614] batch of 24: ok 20  [275s]  total ok 128/144  elapsed 280s
+  [7/614] batch of 24: ok 23  [313s]  total ok 151/168  elapsed 318s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+  [8/614] batch of 24: ok 21  [336s]  total ok 172/192  elapsed 341s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+  [9/614] batch of 24: ok 20  [351s]  total ok 192/216  elapsed 356s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+  [10/614] batch of 24: ok 24  [25813s]  total ok 216/240  elapsed 26131s
+  [11/614] batch of 24: ok 24  [25897s]  total ok 240/264  elapsed 26169s
+  [12/614] batch of 24: ok 24  [25821s]  total ok 264/288  elapsed 26177s
+  [13/614] batch of 24: ok 24  [27034s]  total ok 288/312  elapsed 27277s
+  [14/614] batch of 24: ok 22  [27078s]  total ok 310/336  elapsed 27302s
+  [15/614] batch of 24: ok 23  [27043s]  total ok 333/360  elapsed 27323s
+  [16/614] batch of 24: ok 22  [27153s]  total ok 355/384  elapsed 27338s
+  [17/614] batch of 24: ok 24  [27000s]  total ok 379/408  elapsed 27341s
+  [18/614] batch of 24: ok 23  [27165s]  total ok 402/432  elapsed 27405s
+  [19/614] batch of 24: ok 24  [1365s]  total ok 426/456  elapsed 27496s
+  [20/614] batch of 24: ok 23  [159s]  total ok 449/480  elapsed 27499s
+  [21/614] batch of 24: ok 23  [1325s]  total ok 472/504  elapsed 27502s
+  [22/614] batch of 24: ok 24  [180s]  total ok 496/528  elapsed 27503s
+  [23/614] batch of 24: ok 24  [166s]  total ok 520/552  elapsed 27504s
+  [24/614] batch of 24: ok 24  [1339s]  total ok 544/576  elapsed 27508s
+  [25/614] batch of 24: ok 23  [252s]  total ok 567/600  elapsed 27528s
+  [26/614] batch of 24: ok 23  [226s]  total ok 590/624  elapsed 27528s
+  [27/614] batch of 24: ok 23  [135s]  total ok 613/648  elapsed 27539s
+  [28/614] batch of 24: ok 24  [120s]  total ok 637/672  elapsed 27620s
+  [29/614] batch of 24: ok 24  [120s]  total ok 661/696  elapsed 27622s
+  [30/614] batch of 24: ok 24  [120s]  total ok 685/720  elapsed 27623s
+  [31/614] batch of 24: ok 24  [125s]  total ok 709/744  elapsed 27629s
+  [32/614] batch of 24: ok 24  [126s]  total ok 733/768  elapsed 27633s
+  [33/614] batch of 24: ok 24  [114s]  total ok 757/792  elapsed 27643s
+  [34/614] batch of 24: ok 24  [146s]  total ok 781/816  elapsed 27674s
+  [35/614] batch of 24: ok 23  [180s]  total ok 804/840  elapsed 27676s
+  [36/614] batch of 24: ok 24  [68s]  total ok 828/864  elapsed 27690s
+  [37/614] batch of 24: ok 22  [158s]  total ok 850/888  elapsed 27697s
+  [38/614] batch of 24: ok 24  [80s]  total ok 874/912  elapsed 27703s
+  [39/614] batch of 24: ok 24  [84s]  total ok 898/936  elapsed 27704s
+  [40/614] batch of 24: ok 24  [78s]  total ok 922/960  elapsed 27707s
+  [41/614] batch of 24: ok 24  [78s]  total ok 946/984  elapsed 27721s
+  [42/614] batch of 24: ok 24  [64s]  total ok 970/1008  elapsed 27740s
+  [43/614] batch of 24: ok 24  [71s]  total ok 994/1032  elapsed 27762s
+  [44/614] batch of 24: ok 21  [130s]  total ok 1015/1056  elapsed 27763s
+  [45/614] batch of 24: ok 24  [74s]  total ok 1039/1080  elapsed 27772s
+  [46/614] batch of 24: ok 23  [104s]  total ok 1062/1104  elapsed 27779s
+  [47/614] batch of 24: ok 22  [116s]  total ok 1084/1128  elapsed 27819s
+  [48/614] batch of 24: ok 22  [99s]  total ok 1106/1152  elapsed 27819s
+  [49/614] batch of 24: ok 20  [136s]  total ok 1126/1176  elapsed 27839s
+  [50/614] batch of 24: ok 19  [217s]  total ok 1145/1200  elapsed 27924s
+  [51/614] batch of 24: ok 21  [188s]  total ok 1166/1224  elapsed 27928s
+  [52/614] batch of 24: ok 14  [241s]  total ok 1180/1248  elapsed 28005s
+  [53/614] batch of 24: ok 21  [248s]  total ok 1201/1272  elapsed 28010s
+  [54/614] batch of 24: ok 16  [280s]  total ok 1217/1296  elapsed 28051s
+  [55/614] batch of 24: ok 13  [284s]  total ok 1230/1320  elapsed 28063s
+  [56/614] batch of 24: ok 18  [257s]  total ok 1248/1344  elapsed 28076s
+  [57/614] batch of 24: ok 18  [254s]  total ok 1266/1368  elapsed 28094s
+  [58/614] batch of 24: ok 15  [278s]  total ok 1281/1392  elapsed 28098s
+  [59/614] batch of 24: ok 20  [289s]  total ok 1301/1416  elapsed 28213s
+  [60/614] batch of 24: ok 23  [290s]  total ok 1324/1440  elapsed 28218s
+  [61/614] batch of 24: ok 18  [242s]  total ok 1342/1464  elapsed 28251s
+  [62/614] batch of 24: ok 18  [276s]  total ok 1360/1488  elapsed 28281s
+  [63/614] batch of 24: ok 18  [277s]  total ok 1378/1512  elapsed 28353s
+  [64/614] batch of 24: ok 17  [307s]  total ok 1395/1536  elapsed 28358s
+  [65/614] batch of 24: ok 18  [296s]  total ok 1413/1560  elapsed 28358s
+  [66/614] batch of 24: ok 15  [279s]  total ok 1428/1584  elapsed 28373s
+  [67/614] batch of 24: ok 19  [316s]  total ok 1447/1608  elapsed 28414s
+  [68/614] batch of 24: ok 16  [300s]  total ok 1463/1632  elapsed 28518s
+  [69/614] batch of 24: ok 19  [325s]  total ok 1482/1656  elapsed 28538s
+  [70/614] batch of 24: ok 22  [313s]  total ok 1504/1680  elapsed 28594s
+  [71/614] batch of 24: ok 18  [349s]  total ok 1522/1704  elapsed 28600s
+  [72/614] batch of 24: ok 18  [284s]  total ok 1540/1728  elapsed 28643s
+  [73/614] batch of 24: ok 20  [294s]  total ok 1560/1752  elapsed 28653s
+  [74/614] batch of 24: ok 21  [309s]  total ok 1581/1776  elapsed 28662s
+  [75/614] batch of 24: ok 21  [289s]  total ok 1602/1800  elapsed 28662s
+  [76/614] batch of 24: ok 19  [256s]  total ok 1621/1824  elapsed 28670s
+  [77/614] batch of 24: ok 17  [171s]  total ok 1638/1848  elapsed 28689s
+  [78/614] batch of 24: ok 23  [189s]  total ok 1661/1872  elapsed 28727s
+  [79/614] batch of 24: ok 21  [182s]  total ok 1682/1896  elapsed 28776s
+  [80/614] batch of 24: ok 23  [202s]  total ok 1705/1920  elapsed 28803s
+  [81/614] batch of 24: ok 20  [229s]  total ok 1725/1944  elapsed 28882s
+  [82/614] batch of 24: ok 22  [239s]  total ok 1747/1968  elapsed 28882s
+  [83/614] batch of 24: ok 22  [236s]  total ok 1769/1992  elapsed 28898s
+  [84/614] batch of 24: ok 20  [243s]  total ok 1789/2016  elapsed 28906s
+  [85/614] batch of 24: ok 22  [256s]  total ok 1811/2040  elapsed 28926s
+  [86/614] batch of 24: ok 24  [281s]  total ok 1835/2064  elapsed 28970s
+  [87/614] batch of 24: ok 22  [308s]  total ok 1857/2088  elapsed 29036s
+  [88/614] batch of 24: ok 22  [308s]  total ok 1879/2112  elapsed 29084s
+  [89/614] batch of 24: ok 20  [312s]  total ok 1899/2136  elapsed 29115s

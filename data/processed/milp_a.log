@@ -1,0 +1,93 @@
+﻿pool 6503 variants, 569121 columns  [1s]
+current triples covered by the column set: 399/399
+MIP start value: 507,060.2 kg
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+MIP has 1200 rows; 569121 cols; 1707363 nonzeros; 569121 integer variables (569121 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [3e+01, 3e+03]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 1e+00]
+Assessing feasibility of MIP solution using primal feasibility and integrality tolerances of 1e-06: feasible
+Presolving model
+1200 rows, 569121 cols, 1707363 nonzeros 0s
+1200 rows, 347434 cols, 1042302 nonzeros 6s
+1199 rows, 329966 cols, 989812 nonzeros 116s
+1199 rows, 329867 cols, 989515 nonzeros 116s
+Presolve reductions: rows 1199(-1); columns 329867(-239254); nonzeros 989515(-717848) 
+
+MIP start solution is feasible: objective value is -507060.171087
+
+Solving MIP model with:
+   1199 rows
+   329867 cols (329867 binary, 0 integer, 0 implied int., 0 continuous, 0 domain fixed)
+   989515 nonzeros
+   Thread count: 10 available cores, 12 logical processors, using up to 2 workers across 2 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -1151550.458239 -507060.171087   127.10%        0      0      0         0   288.7s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%        0      0      0     46464   369.5s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%        3      1      0     46488   382.2s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%       40      2      0     46506   394.2s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%       76      3      0     46526   406.6s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%      112      4      0     46556   418.3s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%      138      5      0     46567   430.0s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%      170      6      0     46625   443.0s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%      186      7      0     46719   455.8s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%      208      8      0     46747   691.7s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%      241      9      0     46760   703.4s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%      262     10      0     46899   715.0s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%      315     11      0     46927   727.4s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%      347     12      0     46963   737.5s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%      384     13      0     47083   749.9s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%      398     14      0     47248   760.2s
+         0       0         0   0.00%   -508769.445273  -507060.171087     0.34%      424     15      0     47339   770.8s
+         0       0         0   0.00%   -508769.034988  -507060.171087     0.34%      436     16      0     50564   816.4s
+         0       0         0   0.00%   -508769.034988  -507060.171087     0.34%      465     17      0     50613   823.5s
+         0       0         0   0.00%   -508769.034988  -507060.171087     0.34%      497     18      0     50644   831.6s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -508769.034988  -507060.171087     0.34%      528     19      0     50712   841.2s
+         0       0         0   0.00%   -508769.034988  -507060.171087     0.34%      551     20      0     50767   847.9s
+         0       0         0   0.00%   -508769.034988  -507060.171087     0.34%      575     21      0     50818   854.3s
+         0       0         0   0.00%   -508769.034988  -507060.171087     0.34%      618     22      0     50909   871.4s
+         0       0         0   0.00%   -508769.034988  -507060.171087     0.34%      618     22      0     50909   903.6s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      -507060.171087
+  Dual bound        -508769.034988
+  Gap               0.337% (tolerance: 0.01%)
+  P-D integral      367.04
+  Solution status   feasible
+                    -507060.171087 (objective)
+  Timing            903.64
+                    253.92 (Presolve)
+                        MIP    time [calls] = 234.22 [1]
+                        subMIP time [calls] = 19.70 [1]
+                    649.64 (Solve)
+                        MIP    time [calls] = 637.36 [1]
+                        subMIP time [calls] = 12.28 [1]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [1]
+  Max sub-MIP depth 2
+  Nodes             0
+  Repair LPs        0
+  LP iterations     50909
+                    0 (strong br.)
+                    4445 (separation)
+                    0 (heuristics)
+MILP: 507,060.2 kg  (mip gap 3.37e-03)
+validator: feasible=True total m_d = 507,060.2 kg (399 transfers)
+Submission written (507,057.5 -> 507,060.2 kg)

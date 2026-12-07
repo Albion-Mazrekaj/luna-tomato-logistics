@@ -1,0 +1,185 @@
+﻿Pass L1: 50 long libraries (of 50)
+  [1/50] l=181 47s  elapsed 50s
+  [2/50] l=262 47s  elapsed 50s
+  [3/50] l=164 48s  elapsed 51s
+  [4/50] l=271 48s  elapsed 51s
+  [5/50] l=207 47s  elapsed 97s
+  [6/50] l=154 48s  elapsed 98s
+  [7/50] l=286 48s  elapsed 99s
+  [8/50] l=270 48s  elapsed 99s
+  [9/50] l=259 48s  elapsed 147s
+  [10/50] l=162 48s  elapsed 147s
+  [11/50] l=219 50s  elapsed 148s
+  [12/50] l=150 51s  elapsed 148s
+  [13/50] l=299 49s  elapsed 196s
+  [14/50] l=234 48s  elapsed 196s
+  [15/50] l=171 49s  elapsed 196s
+  [16/50] l=227 49s  elapsed 197s
+  [17/50] l=217 47s  elapsed 243s
+  [18/50] l=242 46s  elapsed 243s
+  [19/50] l=223 47s  elapsed 243s
+  [20/50] l=243 48s  elapsed 243s
+  [21/50] l=202 48s  elapsed 291s
+  [22/50] l=163 48s  elapsed 292s
+  [23/50] l=290 49s  elapsed 292s
+  [24/50] l=185 50s  elapsed 293s
+  [25/50] l=224 48s  elapsed 339s
+  [26/50] l=155 47s  elapsed 340s
+  [27/50] l=189 48s  elapsed 340s
+  [28/50] l=269 50s  elapsed 341s
+  [29/50] l=236 47s  elapsed 388s
+  [30/50] l=156 48s  elapsed 388s
+  [31/50] l=165 49s  elapsed 389s
+  [32/50] l=295 48s  elapsed 389s
+  [33/50] l=267 47s  elapsed 435s
+  [34/50] l=186 47s  elapsed 436s
+  [35/50] l=287 48s  elapsed 436s
+  [36/50] l=205 49s  elapsed 438s
+  [37/50] l=283 47s  elapsed 483s
+  [38/50] l=240 49s  elapsed 484s
+  [39/50] l=252 48s  elapsed 486s
+  [40/50] l=254 50s  elapsed 486s
+  [41/50] l=152 47s  elapsed 531s
+  [42/50] l=216 49s  elapsed 532s
+  [43/50] l=255 48s  elapsed 534s
+  [44/50] l=193 48s  elapsed 534s
+  [45/50] l=160 45s  elapsed 577s
+  [46/50] l=161 46s  elapsed 577s
+  [47/50] l=166 46s  elapsed 580s
+  [48/50] l=172 47s  elapsed 581s
+  [49/50] l=175 43s  elapsed 619s
+  [50/50] l=275 43s  elapsed 620s
+Pass L2: 89 pairs over 29 l
+  [1/89] e=230 l=234: +2 (901/91d, 924/66d)  [56s] elapsed 59s
+  [2/89] e=230 l=172: +3 (909/98d, 945/84d, 950/67d)  [68s] elapsed 70s
+  [3/89] e=230 l=202: +3 (906/99d, 935/89d, 951/67d)  [68s] elapsed 71s
+  [4/89] e=230 l=181: +2 (901/87d, 955/67d)  [71s] elapsed 73s
+  [5/89] e=280 l=193: +2 (1202/77d, 1219/58d)  [70s] elapsed 129s
+  [6/89] e=280 l=242: +1 (1001/70d)  [76s] elapsed 147s
+  [7/89] e=280 l=252: +1 (1080/31d)  [78s] elapsed 149s
+  [8/89] e=280 l=295: +2 (1129/58d, 1162/50d)  [80s] elapsed 154s
+python.exe : 
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+At line:1 char:639
++ ... ERED = "1"; & $py "$sp\run_gto_long.py" *> "$sp\run_gto_long.log"; &  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\<user>...scalar subtract:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+  [9/89] e=281 l=205: +2 (905/82d, 956/59d)  [72s] elapsed 201s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+  [10/89] e=281 l=242: +1 (946/58d)  [60s] elapsed 207s
+  [11/89] e=281 l=252: +2 (911/88d, 949/67d)  [67s] elapsed 217s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+  [12/89] e=281 l=270: +3 (908/99d, 908/91d, 952/67d)  [77s] elapsed 231s
+  [13/89] e=282 l=152: +3 (934/97d, 976/93d, 986/67d)  [69s] elapsed 270s
+  [14/89] e=282 l=164: +2 (934/83d, 964/58d)  [63s] elapsed 270s
+  [15/89] e=282 l=234: +2 (915/91d, 938/66d)  [54s] elapsed 271s
+  [16/89] e=282 l=270: +3 (920/99d, 921/91d, 965/67d)  [78s] elapsed 309s
+  [17/89] e=283 l=193: +2 (1214/77d, 1231/58d)  [71s] elapsed 341s
+  [18/89] e=283 l=252: +1 (1088/31d)  [79s] elapsed 350s
+  [19/89] e=283 l=242: +2 (1194/76d, 1224/58d)  [87s] elapsed 357s
+  [20/89] e=284 l=165: +2 (901/77d, 903/66d)  [48s] elapsed 389s
+  [21/89] e=283 l=295: +2 (1134/58d, 1171/50d)  [81s] elapsed 390s
+  [22/89] e=284 l=181: +1 (959/67d)  [64s] elapsed 414s
+  [23/89] e=284 l=202: +2 (947/93d, 969/68d)  [62s] elapsed 419s
+  [24/89] e=284 l=290: +3 (962/93d, 963/85d, 985/68d)  [44s] elapsed 434s
+  [25/89] e=284 l=269: +1 (998/67d)  [51s] elapsed 440s
+  [26/89] e=285 l=162: +2 (932/59d, 968/59d)  [83s] elapsed 496s
+  [27/89] e=285 l=181: +2 (953/76d, 982/67d)  [85s] elapsed 504s
+  [28/89] e=285 l=252: +1 (910/67d)  [76s] elapsed 516s
+  [29/89] e=285 l=193: +2 (938/84d, 1049/48d)  [85s] elapsed 519s
+  [30/89] e=285 l=295: +1 (918/66d)  [68s] elapsed 565s
+  [31/89] e=286 l=181: +3 (935/93d, 952/92d, 965/66d)  [69s] elapsed 573s
+  [32/89] e=286 l=242: +1 (956/58d)  [58s] elapsed 578s
+  [33/89] e=286 l=189: +2 (927/88d, 954/58d)  [67s] elapsed 583s
+  [34/89] e=287 l=227: +3 (906/96d, 936/77d, 947/67d)  [45s] elapsed 628s
+  [35/89] e=287 l=202: +2 (907/96d, 921/59d)  [53s] elapsed 631s
+  [36/89] e=286 l=270: +3 (918/99d, 918/91d, 962/67d)  [78s] elapsed 643s
+  [37/89] e=287 l=171: +3 (917/100d, 917/92d, 957/67d)  [76s] elapsed 649s
+  [38/89] e=287 l=259: +2 (914/94d, 953/67d)  [30s] elapsed 658s
+  [39/89] e=288 l=160: +2 (936/87d, 982/41d)  [66s] elapsed 697s
+  [40/89] e=288 l=224: +2 (940/78d, 958/67d)  [57s] elapsed 700s
+  [41/89] e=288 l=269: +3 (962/93d, 962/85d, 991/67d)  [60s] elapsed 710s
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2357: 
+RuntimeWarning: invalid value encountered in scalar multiply
+  q = (xf - fulc) * (fx - fnfc)
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2358: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  p = (xf - fulc) * q - (xf - nfc) * r
+C:\Users\<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\scipy\optimize\_optimize.py:2359: 
+RuntimeWarning: invalid value encountered in scalar subtract
+  q = 2.0 * (q - r)
+  [42/89] e=288 l=271: +3 (989/94d, 990/86d, 1000/58d)  [75s] elapsed 734s
+  [43/89] e=289 l=205: +2 (926/87d, 993/67d)  [64s] elapsed 760s
+  [44/89] e=289 l=217: +2 (918/88d, 982/68d)  [55s] elapsed 764s
+  [45/89] e=289 l=207: +2 (954/82d, 977/59d)  [70s] elapsed 770s
+  [46/89] e=290 l=181: +2 (919/90d, 946/58d)  [45s] elapsed 805s
+  [47/89] e=289 l=224: +2 (917/92d, 971/67d)  [74s] elapsed 808s
+  [48/89] e=290 l=207: +2 (943/82d, 965/59d)  [69s] elapsed 833s
+  [49/89] e=290 l=224: +3 (905/92d, 935/77d, 960/67d)  [64s] elapsed 834s
+  [50/89] e=290 l=240: +3 (926/90d, 954/85d, 960/67d)  [43s] elapsed 848s
+  [51/89] e=291 l=234: +3 (958/93d, 959/85d, 972/67d)  [77s] elapsed 885s
+  [52/89] e=291 l=269: +3 (957/93d, 957/85d, 986/67d)  [60s] elapsed 893s
+  [53/89] e=291 l=299: +3 (910/95d, 937/84d, 966/59d)  [49s] elapsed 897s
+  [54/89] e=291 l=271: +2 (977/93d, 995/58d)  [76s] elapsed 909s
+  [55/89] e=292 l=172: +3 (919/99d, 955/84d, 961/67d)  [68s] elapsed 953s
+  [56/89] e=292 l=234: +2 (911/91d, 935/66d)  [58s] elapsed 956s
+  [57/89] e=292 l=181: +2 (911/87d, 965/67d)  [71s] elapsed 964s
+  [58/89] e=292 l=254: +3 (922/98d, 946/93d, 970/58d)  [72s] elapsed 981s
+  [59/89] e=293 l=162: +2 (938/59d, 973/59d)  [81s] elapsed 1034s
+  [60/89] e=293 l=193: +2 (944/84d, 1055/48d)  [84s] elapsed 1040s
+  [61/89] e=293 l=252: +1 (916/67d)  [76s] elapsed 1040s
+  [62/89] e=293 l=259: +3 (947/94d, 948/86d, 978/59d)  [84s] elapsed 1065s
+  [63/89] e=293 l=295: +1 (924/66d)  [71s] elapsed 1104s
+  [64/89] e=294 l=162: +1 (937/59d)  [69s] elapsed 1108s
+  [65/89] e=294 l=181: +2 (959/76d, 959/59d)  [72s] elapsed 1112s
+  [66/89] e=294 l=252: +1 (915/67d)  [71s] elapsed 1136s
+  [67/89] e=295 l=165: +2 (901/77d, 903/66d)  [48s] elapsed 1156s
+  [68/89] e=294 l=295: +1 (923/66d)  [66s] elapsed 1170s
+  [69/89] e=295 l=202: +2 (947/93d, 969/68d)  [37s] elapsed 1173s
+  [70/89] e=295 l=181: +1 (959/67d)  [64s] elapsed 1176s
+  [71/89] e=295 l=269: +1 (998/67d)  [50s] elapsed 1207s
+  [72/89] e=295 l=290: +3 (962/93d, 963/85d, 985/68d)  [44s] elapsed 1214s
+  [73/89] e=296 l=161: +3 (903/96d, 936/84d, 973/67d)  [59s] elapsed 1232s
+  [74/89] e=296 l=205: +2 (905/82d, 956/59d)  [73s] elapsed 1249s
+  [75/89] e=296 l=252: +2 (910/88d, 948/67d)  [46s] elapsed 1252s
+  [76/89] e=296 l=270: +3 (907/99d, 908/91d, 951/67d)  [76s] elapsed 1291s
+  [77/89] e=297 l=172: +3 (960/92d, 960/84d, 965/67d)  [77s] elapsed 1309s
+  [78/89] e=297 l=234: +1 (939/66d)  [66s] elapsed 1318s
+  [79/89] e=297 l=181: +3 (955/100d, 957/92d, 970/67d)  [82s] elapsed 1331s
+  [80/89] e=297 l=295: +1 (934/66d)  [64s] elapsed 1355s
+  [81/89] e=298 l=205: +3 (944/93d, 945/85d, 971/59d)  [61s] elapsed 1370s
+  [82/89] e=298 l=224: +2 (943/78d, 961/67d)  [58s] elapsed 1376s
+  [83/89] e=298 l=269: +3 (965/93d, 965/85d, 993/67d)  [61s] elapsed 1391s
+  [84/89] e=298 l=271: +3 (992/94d, 992/86d, 1003/58d)  [74s] elapsed 1429s
+  [85/89] e=299 l=172: +3 (921/99d, 957/84d, 962/67d)  [68s] elapsed 1437s
+  [86/89] e=299 l=181: +2 (913/87d, 967/67d)  [71s] elapsed 1447s
+  [87/89] e=299 l=202: +3 (918/100d, 947/88d, 963/67d)  [68s] elapsed 1460s
+  [88/89] e=299 l=234: +2 (913/91d, 936/66d)  [54s] elapsed 1483s
+  [89/89] e=299 l=254: +3 (924/98d, 948/93d, 971/58d)  [62s] elapsed 1499s
+done

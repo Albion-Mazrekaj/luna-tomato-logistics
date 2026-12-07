@@ -1,0 +1,98 @@
+﻿caches: trajectories_le.json, trajectories_le10.json, trajectories_le2.json, trajectories_le3.json, trajectories_le4.json, trajectories_le5.json, trajectories_le6.json, trajectories_le7.json, trajectories_le8.json, trajectories_le9.json, trajectories_gtogeo.json
+pool 8427 variants, 737850 columns  [0s]
+current triples covered by the column set: 400/400
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+LP has 1200 rows; 737850 cols; 2213550 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [3e+01, 3e+03]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+1200 rows, 737850 cols, 2213550 nonzeros 0s
+1200 rows, 737850 cols, 2213550 nonzeros 0s
+Presolve reductions: rows 1200(-0); columns 737850(-0); nonzeros 2213550(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 1.8s
+       2567    -6.9176625926e+05 Pr: 291(2187) 6.9s
+      10343    -5.6916784980e+05 Pr: 311(10504) 12.0s
+      16460    -5.3074065443e+05 Pr: 396(3409.5) 17.0s
+      22466    -5.2818940450e+05 Pr: 351(4687) 22.0s
+      27682    -5.2693911610e+05 Pr: 287(1589) 27.1s
+      32028    -5.1325837359e+05 Pr: 329(5316) 32.1s
+      34898    -5.1301696811e+05 Pr: 249(878) 37.4s
+      36274    -5.1291315796e+05 Pr: 246(325) 42.7s
+      36752    -5.1290030250e+05 Pr: 0(0); Du: 0(6.3817e-09) 46.0s
+Model status        : Optimal
+Simplex   iterations: 36752
+Objective value     : -5.1290030250e+05
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :         46.06
+LP upper bound: 512,900.3 kg
+dive: 294 fixed (391,975.9 kg), 19152 free columns
+MIP has 1200 rows; 19152 cols; 57456 nonzeros; 19152 integer variables (19152 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [5e+01, 3e+03]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+1200 rows, 19152 cols, 57456 nonzeros 0s
+317 rows, 9576 cols, 28682 nonzeros 0s
+300 rows, 7940 cols, 23387 nonzeros 0s
+Presolve reductions: rows 300(-900); columns 7940(-11212); nonzeros 23387(-34069) 
+
+Solving MIP model with:
+   300 rows
+   7940 cols (7940 binary, 0 integer, 0 implied int., 0 continuous, 0 domain fixed)
+   23387 nonzeros
+   Thread count: 10 available cores, 12 logical processors, using up to 2 workers across 2 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ z       0       0         0   0.00%   -inf            0                  Large        0      0      0         0     0.3s
+ J       0       0         0   0.00%   -inf            -1142.377601       Large        0      0      0         0     0.4s
+ S       0       0         0   0.00%   -230144.515608  -52409.518597    339.13%        0      0      0         0     0.5s
+         0       0         0   0.00%   -120924.395329  -52409.518597    130.73%        0      0      0      1175     0.5s
+ L       0       0         0   0.00%   -120886.38269   -120886.38269      0.00%       93      2      0      1213     2.0s
+         1       0         1 100.00%   -120886.38269   -120886.38269      0.00%       93      2      0      2350     2.1s
+
+Solving report
+  Status            Optimal
+  Primal bound      -120886.38269
+  Dual bound        -120886.38269
+  Gap               0% (tolerance: 0.01%)
+  P-D integral      2.04
+  Solution status   feasible
+                    -120886.38269 (objective)
+                    1.55653268052e-13 (integrality violation)
+  Timing            2.05
+                    0.47 (Presolve)
+                        MIP    time [calls] = 0.32 [1]
+                        subMIP time [calls] = 0.15 [5]
+                    1.58 (Solve)
+                        MIP    time [calls] = 0.33 [1]
+                        subMIP time [calls] = 1.26 [5]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [5]
+  Max sub-MIP depth 10
+  Nodes             1
+  Repair LPs        0
+  LP iterations     2350
+                    0 (strong br.)
+                    38 (separation)
+                    1137 (heuristics)
+residual MILP: 120,886.4 kg (gap 0.00e+00) -> total 512,862.3 kg
+validator: feasible=True total m_d = 512,862.3 kg (400 transfers)
+Submission written (512,782.7 -> 512,862.3 kg)
